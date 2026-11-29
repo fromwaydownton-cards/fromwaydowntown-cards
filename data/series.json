@@ -1,5 +1,5 @@
 {
- "n": 22,
+ "n": 23,
  "days": {
   "20261107": {
    "n": 1,
@@ -144,6 +144,13 @@
    "kind": "current",
    "key": "guess:20261127",
    "answer": "Scottie Barnes (TOR), 34 pts vs his usual 18.1"
+  },
+  "20261129": {
+   "n": 23,
+   "kind": "legend",
+   "slug": "durant-2014",
+   "key": "legend:20261129",
+   "answer": "Kevin Durant, 2013-14 season"
   }
  },
  "used": [
@@ -158,6 +165,7 @@
   "wemby-2025",
   "tatum-2023",
   "benwallace-2004",
-  "rose-2011"
+  "rose-2011",
+  "durant-2014"
  ]
 }
