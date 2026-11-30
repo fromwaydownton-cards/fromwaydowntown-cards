@@ -1,5 +1,5 @@
 {
- "n": 23,
+ "n": 24,
  "days": {
   "20261107": {
    "n": 1,
@@ -151,6 +151,13 @@
    "slug": "durant-2014",
    "key": "legend:20261129",
    "answer": "Kevin Durant, 2013-14 season"
+  },
+  "20261130": {
+   "n": 24,
+   "kind": "legend",
+   "slug": "kobe-60",
+   "key": "legend:20261130",
+   "answer": "Kobe Bryant, 60 pts on Apr 13, 2016"
   }
  },
  "used": [
@@ -166,6 +173,7 @@
   "tatum-2023",
   "benwallace-2004",
   "rose-2011",
-  "durant-2014"
+  "durant-2014",
+  "kobe-60"
  ]
 }

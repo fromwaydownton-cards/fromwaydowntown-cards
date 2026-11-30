@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "legend:20261127",
-      "kind": "legend",
-      "test": false,
-      "folder": "cards/guess/20261127-legend.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261127-legend.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #21. His shot chart from the 2010-11 season: 25.0 points a game. Who is it?\n\nLast time's answer: Jaden McDaniels (MIN), 32 pts vs his usual 14.8. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-11-27T20:00:00-06:00",
-      "title": "Guess the player #21",
-      "queued_at": "2026-11-27T10:57:15+00:00",
-      "subject": "rose-2011",
-      "n": 21,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261127-legend.mp4"
-      ]
-    },
-    {
       "key": "guess:20261127",
       "kind": "guess",
       "test": false,
@@ -55,6 +36,76 @@
       "n": 23,
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261129-legend.mp4"
+      ]
+    },
+    {
+      "key": "weekly:20261129",
+      "kind": "weekly",
+      "test": false,
+      "folder": "cards/weekly/20261123-20261129-1.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261123-20261129-1.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261123-20261129-2.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261123-20261129-3.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261123-20261129-4.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261123-20261129-5.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261123-20261129-6.jpg"
+      ],
+      "caption": "Victor Wembanyama led the league with 36.3 points a game this week. Who had the best week?\n\nNBA weekly leaders, Nov 23-29 (per game, min 2 games).\n\nPoints: Victor Wembanyama (SAS) 36.3 PPG\nRebounds: Ivica Zubac (IND) 15.7 RPG\nAssists: Jusuf Nurkic (UTA) 12.0 APG\nSteals: Jeremiah Fears (NOP) 4.3 SPG\nBlocks: Victor Wembanyama (SAS) 3.7 BPG\nThrees Made: Keyonte George (UTA) 4.7 3PM\n\nDrop your pick in the comments. Follow for Guess the Player every night.\n\n#NBA #NBAStats #hoops #basketball",
+      "carousel_on": [
+        "facebook",
+        "instagram"
+      ],
+      "first_comment": "Best week? Vote \ud83d\udc47 1) Wembanyama  2) Zubac  3) Nurkic",
+      "post_at": "2026-11-30T12:00:00-06:00",
+      "title": "NBA weekly leaders Nov 23-29",
+      "week": [
+        "20261123",
+        "20261129"
+      ],
+      "queued_at": "2026-11-30T13:11:05+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261129-weekly.mp4"
+      ]
+    },
+    {
+      "key": "mvp:20261129",
+      "kind": "mvp",
+      "test": false,
+      "folder": "cards/mvp/20261123-20261129.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/mvp/20261123-20261129.jpg"
+      ],
+      "caption": "MVP LADDER, week of Nov 23-Nov 29. Is Wembanyama really No. 1?\n\n1. Victor Wembanyama (SAS) 36.3 PPG, on/off +17, team 17-4\n2. Giannis Antetokounmpo (MIA) 30.0 PPG, on/off +38, team 12-7\n3. Ayo Dosunmu (MIN) 25.0 PPG, on/off +44, team 15-6\n4. Cooper Flagg (DAL) 29.0 PPG, on/off -7, team 12-7\n5. Luka Doncic (LAL) 32.3 PPG, on/off +25, team 16-4\n\nRanked by Game Score, on/off impact and team record. Who's too high? Who's missing?\n\n#NBA #MVP #NBAStats #hoops #basketball",
+      "first_comment": "Your top 5? Drop it below \ud83d\udc47",
+      "post_at": "2026-11-30T17:00:00-06:00",
+      "week": [
+        "20261123",
+        "20261129"
+      ],
+      "title": "MVP ladder Nov 23-Nov 29",
+      "queued_at": "2026-11-30T13:11:07+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261129-mvp.mp4"
+      ]
+    },
+    {
+      "key": "legend:20261130",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261130-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261130-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #24. 60 points in one game. Here's every shot. Who did it?\n\nLast time's answer: Kevin Durant, 2013-14 season. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-11-30T20:00:00-06:00",
+      "title": "Guess the player #24",
+      "queued_at": "2026-11-30T13:13:27+00:00",
+      "subject": "kobe-60",
+      "n": 24,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261130-legend.mp4"
       ]
     }
   ]
