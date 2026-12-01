@@ -1,0 +1,87 @@
+{
+ "date": "20261201",
+ "games": [
+  {
+   "id": "401910068",
+   "start": "2026-12-02T00:00Z",
+   "final": false,
+   "status": "12/1 - 7:00 PM EST",
+   "home": "CLE",
+   "away": "IND",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910069",
+   "start": "2026-12-02T00:00Z",
+   "final": false,
+   "status": "12/1 - 7:00 PM EST",
+   "home": "PHI",
+   "away": "MEM",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910070",
+   "start": "2026-12-02T00:30Z",
+   "final": false,
+   "status": "12/1 - 7:30 PM EST",
+   "home": "MIA",
+   "away": "ATL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910071",
+   "start": "2026-12-02T01:00Z",
+   "final": false,
+   "status": "12/1 - 8:00 PM EST",
+   "home": "CHI",
+   "away": "NYK",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910072",
+   "start": "2026-12-02T01:30Z",
+   "final": false,
+   "status": "12/1 - 8:30 PM EST",
+   "home": "HOU",
+   "away": "TOR",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910073",
+   "start": "2026-12-02T02:00Z",
+   "final": false,
+   "status": "12/1 - 9:00 PM EST",
+   "home": "PHX",
+   "away": "LAC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910075",
+   "start": "2026-12-02T03:00Z",
+   "final": false,
+   "status": "12/1 - 10:00 PM EST",
+   "home": "GSW",
+   "away": "UTA",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910074",
+   "start": "2026-12-02T04:00Z",
+   "final": false,
+   "status": "12/1 - 11:00 PM EST",
+   "home": "POR",
+   "away": "MIN",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}

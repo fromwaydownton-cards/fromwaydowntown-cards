@@ -1,5 +1,5 @@
 {
- "n": 24,
+ "n": 25,
  "days": {
   "20261107": {
    "n": 1,
@@ -158,6 +158,12 @@
    "slug": "kobe-60",
    "key": "legend:20261130",
    "answer": "Kobe Bryant, 60 pts on Apr 13, 2016"
+  },
+  "20261201": {
+   "n": 25,
+   "kind": "current",
+   "key": "guess:20261130",
+   "answer": "John Collins (DET), 33 pts vs his usual 13.6"
   }
  },
  "used": [
