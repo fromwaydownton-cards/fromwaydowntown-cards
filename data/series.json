@@ -1,5 +1,5 @@
 {
- "n": 25,
+ "n": 26,
  "days": {
   "20261107": {
    "n": 1,
@@ -164,6 +164,13 @@
    "kind": "current",
    "key": "guess:20261130",
    "answer": "John Collins (DET), 33 pts vs his usual 13.6"
+  },
+  "20261202": {
+   "n": 26,
+   "kind": "legend",
+   "slug": "harden-61",
+   "key": "legend:20261202",
+   "answer": "James Harden, 61 pts on Jan 23, 2019"
   }
  },
  "used": [
@@ -180,6 +187,7 @@
   "benwallace-2004",
   "rose-2011",
   "durant-2014",
-  "kobe-60"
+  "kobe-60",
+  "harden-61"
  ]
 }

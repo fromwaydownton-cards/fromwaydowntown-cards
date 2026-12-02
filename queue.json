@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "legend:20261129",
-      "kind": "legend",
-      "test": false,
-      "folder": "cards/guess/20261129-legend.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261129-legend.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #23. His shot chart from the 2013-14 season: 32.0 points a game. Who is it?\n\nLast time's answer: Scottie Barnes (TOR), 34 pts vs his usual 18.1. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-11-29T20:00:00-06:00",
-      "title": "Guess the player #23",
-      "queued_at": "2026-11-29T14:10:49+00:00",
-      "subject": "durant-2014",
-      "n": 23,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261129-legend.mp4"
-      ]
-    },
-    {
       "key": "weekly:20261129",
       "kind": "weekly",
       "test": false,
@@ -106,6 +87,25 @@
       "n": 25,
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261130-guess.mp4"
+      ]
+    },
+    {
+      "key": "legend:20261202",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261202-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261202-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #26. 61 points in one game. Here's every shot. Who did it?\n\nLast time's answer: John Collins (DET), 33 pts vs his usual 13.6. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-02T20:00:00-06:00",
+      "title": "Guess the player #26",
+      "queued_at": "2026-12-02T17:30:15+00:00",
+      "subject": "harden-61",
+      "n": 26,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261202-legend.mp4"
       ]
     }
   ]
