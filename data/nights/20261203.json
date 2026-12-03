@@ -1,0 +1,37 @@
+{
+ "date": "20261203",
+ "games": [
+  {
+   "id": "401910086",
+   "start": "2026-12-04T00:30Z",
+   "final": false,
+   "status": "12/3 - 7:30 PM EST",
+   "home": "MIA",
+   "away": "WAS",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910087",
+   "start": "2026-12-04T01:00Z",
+   "final": false,
+   "status": "12/3 - 8:00 PM EST",
+   "home": "CHI",
+   "away": "CLE",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910089",
+   "start": "2026-12-04T03:00Z",
+   "final": false,
+   "status": "12/3 - 10:00 PM EST",
+   "home": "POR",
+   "away": "UTA",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}

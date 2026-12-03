@@ -1,0 +1,232 @@
+{
+ "pick": {
+  "id": "4592492",
+  "name": "Bones Hyland",
+  "team": "MIN",
+  "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png",
+  "pts": 32,
+  "reb": 2,
+  "ast": 3,
+  "stl": 1,
+  "blk": 0,
+  "tov": 1,
+  "fgm": 11,
+  "fga": 17,
+  "tpm": 8,
+  "tpa": 11,
+  "pm": -8,
+  "ftm": 2,
+  "fta": 2,
+  "pf": 1,
+  "min": 25,
+  "oreb": 0,
+  "dreb": 2,
+  "game": "401910084",
+  "normal": 8.5,
+  "normal_src": "last season",
+  "jump": 23.5
+ },
+ "shots": {
+  "player": {
+   "id": "4592492",
+   "name": "Bones Hyland",
+   "team": "MIN",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png",
+   "pts": 32,
+   "reb": 2,
+   "ast": 3,
+   "stl": 1,
+   "blk": 0,
+   "tov": 1,
+   "fgm": 11,
+   "fga": 17,
+   "tpm": 8,
+   "tpa": 11,
+   "pm": -8,
+   "ftm": 2,
+   "fta": 2,
+   "pf": 1,
+   "min": 25,
+   "oreb": 0,
+   "dreb": 2,
+   "game": "401910084",
+   "normal": 8.5,
+   "normal_src": "last season",
+   "jump": 23.5
+  },
+  "shots": [
+   {
+    "x": 26,
+    "y": 4,
+    "made": false,
+    "value": 0,
+    "type": "Driving Layup Shot",
+    "text": "Brook Lopez blocks Bones Hyland 's 4-foot driving layup",
+    "period": 1,
+    "clock": "7:54"
+   },
+   {
+    "x": 40,
+    "y": 22,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Bones Hyland makes 26-foot three point jumper (Jaden McDaniels assists)",
+    "period": 1,
+    "clock": "7:10"
+   },
+   {
+    "x": 7,
+    "y": 19,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Bones Hyland misses 26-foot three point pullup jump shot",
+    "period": 1,
+    "clock": "5:55"
+   },
+   {
+    "x": 12,
+    "y": -1,
+    "made": true,
+    "value": 2,
+    "type": "Step Back Jump Shot",
+    "text": "Bones Hyland makes 12-foot step back jumpshot",
+    "period": 1,
+    "clock": "4:25"
+   },
+   {
+    "x": 29,
+    "y": 29,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "Bones Hyland makes 28-foot three pointer (Jaden McDaniels assists)",
+    "period": 1,
+    "clock": "3:58"
+   },
+   {
+    "x": 20,
+    "y": 27,
+    "made": true,
+    "value": 3,
+    "type": "Step Back Jump Shot",
+    "text": "Bones Hyland makes 27-foot three point step back jumpshot",
+    "period": 1,
+    "clock": "35.3"
+   },
+   {
+    "x": 39,
+    "y": 21,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Bones Hyland misses 24-foot three point pullup jump shot",
+    "period": 1,
+    "clock": "4.0"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Bones Hyland misses 23-foot three point pullup jump shot",
+    "period": 2,
+    "clock": "2:29"
+   },
+   {
+    "x": 4,
+    "y": 19,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "Bones Hyland makes 28-foot three pointer (Jaden McDaniels assists)",
+    "period": 2,
+    "clock": "2:07"
+   },
+   {
+    "x": 25,
+    "y": 3,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "Bones Hyland makes driving layup (Joan Beringer assists)",
+    "period": 3,
+    "clock": "5:05"
+   },
+   {
+    "x": 9,
+    "y": 21,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "Bones Hyland makes 26-foot three pointer (Zyon Pullin assists)",
+    "period": 3,
+    "clock": "1:29"
+   },
+   {
+    "x": 23,
+    "y": 3,
+    "made": false,
+    "value": 0,
+    "type": "Running Layup Shot",
+    "text": "Bones Hyland misses running layup",
+    "period": 3,
+    "clock": "2.3"
+   },
+   {
+    "x": 17,
+    "y": 24,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "Bones Hyland makes 24-foot three pointer",
+    "period": 4,
+    "clock": "2:21"
+   },
+   {
+    "x": 10,
+    "y": 21,
+    "made": true,
+    "value": 3,
+    "type": "Step Back Jump Shot",
+    "text": "Bones Hyland makes 26-foot three point step back jumpshot",
+    "period": 4,
+    "clock": "1:38"
+   },
+   {
+    "x": 16,
+    "y": 27,
+    "made": true,
+    "value": 3,
+    "type": "Running Jump Shot",
+    "text": "Bones Hyland makes 28-foot running jump shot (Ayo Dosunmu assists)",
+    "period": 4,
+    "clock": "48.9"
+   },
+   {
+    "x": 24,
+    "y": 3,
+    "made": false,
+    "value": 0,
+    "type": "Driving Layup Shot",
+    "text": "Bones Hyland misses driving layup",
+    "period": 4,
+    "clock": "31.9"
+   },
+   {
+    "x": 14,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Fade Away Jump Shot",
+    "text": "Bones Hyland makes 11-foot fade away jump shot",
+    "period": 4,
+    "clock": "0.6"
+   }
+  ],
+  "ft_made": 2,
+  "ft_att": 2
+ }
+}

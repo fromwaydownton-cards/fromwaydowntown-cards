@@ -1,5 +1,5 @@
 {
- "n": 26,
+ "n": 27,
  "days": {
   "20261107": {
    "n": 1,
@@ -171,6 +171,12 @@
    "slug": "harden-61",
    "key": "legend:20261202",
    "answer": "James Harden, 61 pts on Jan 23, 2019"
+  },
+  "20261203": {
+   "n": 27,
+   "kind": "current",
+   "key": "guess:20261202",
+   "answer": "Bones Hyland (MIN), 32 pts vs his usual 8.5"
   }
  },
  "used": [
