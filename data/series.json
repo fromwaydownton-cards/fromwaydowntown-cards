@@ -1,5 +1,5 @@
 {
- "n": 27,
+ "n": 28,
  "days": {
   "20261107": {
    "n": 1,
@@ -177,6 +177,13 @@
    "kind": "current",
    "key": "guess:20261202",
    "answer": "Bones Hyland (MIN), 32 pts vs his usual 8.5"
+  },
+  "20261204": {
+   "n": 28,
+   "kind": "legend",
+   "slug": "olajuwon-2002",
+   "key": "legend:20261204",
+   "answer": "Hakeem Olajuwon, 2001-02 season"
   }
  },
  "used": [
@@ -194,6 +201,7 @@
   "rose-2011",
   "durant-2014",
   "kobe-60",
-  "harden-61"
+  "harden-61",
+  "olajuwon-2002"
  ]
 }

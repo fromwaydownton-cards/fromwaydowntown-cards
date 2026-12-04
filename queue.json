@@ -56,6 +56,25 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261202-guess.mp4"
       ]
+    },
+    {
+      "key": "legend:20261204",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261204-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261204-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #28. His shot chart from the 2001-02 season: 7.1 points a game. Who is it?\n\nLast time's answer: Bones Hyland (MIN), 32 pts vs his usual 8.5. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-04T20:00:00-06:00",
+      "title": "Guess the player #28",
+      "queued_at": "2026-12-04T09:55:15+00:00",
+      "subject": "olajuwon-2002",
+      "n": 28,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261204-legend.mp4"
+      ]
     }
   ]
 }
