@@ -1,0 +1,232 @@
+{
+ "pick": {
+  "id": "4278049",
+  "name": "Daniel Gafford",
+  "team": "DAL",
+  "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+  "pts": 32,
+  "reb": 11,
+  "ast": 5,
+  "stl": 3,
+  "blk": 1,
+  "tov": 1,
+  "fgm": 12,
+  "fga": 17,
+  "tpm": 3,
+  "tpa": 3,
+  "pm": -12,
+  "ftm": 5,
+  "fta": 8,
+  "pf": 3,
+  "min": 33,
+  "oreb": 6,
+  "dreb": 5,
+  "game": "401909451",
+  "normal": 9.5,
+  "normal_src": "last season",
+  "jump": 22.5
+ },
+ "shots": {
+  "player": {
+   "id": "4278049",
+   "name": "Daniel Gafford",
+   "team": "DAL",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png",
+   "pts": 32,
+   "reb": 11,
+   "ast": 5,
+   "stl": 3,
+   "blk": 1,
+   "tov": 1,
+   "fgm": 12,
+   "fga": 17,
+   "tpm": 3,
+   "tpa": 3,
+   "pm": -12,
+   "ftm": 5,
+   "fta": 8,
+   "pf": 3,
+   "min": 33,
+   "oreb": 6,
+   "dreb": 5,
+   "game": "401909451",
+   "normal": 9.5,
+   "normal_src": "last season",
+   "jump": 22.5
+  },
+  "shots": [
+   {
+    "x": 23,
+    "y": 1,
+    "made": false,
+    "value": 0,
+    "type": "Layup Shot Putback",
+    "text": "Daniel Gafford misses two point shot",
+    "period": 1,
+    "clock": "11:04"
+   },
+   {
+    "x": 24,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Running Dunk Shot",
+    "text": "Daniel Gafford makes 1-foot running dunk (Kyrie Irving assists)",
+    "period": 1,
+    "clock": "10:02"
+   },
+   {
+    "x": 23,
+    "y": 25,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Daniel Gafford makes 25-foot three point jumper (Zaccharie Risacher assists)",
+    "period": 1,
+    "clock": "9:07"
+   },
+   {
+    "x": 23,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "Daniel Gafford makes driving layup (Kyrie Irving assists)",
+    "period": 1,
+    "clock": "8:27"
+   },
+   {
+    "x": 29,
+    "y": 25,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Daniel Gafford makes 25-foot three point jumper (Zaccharie Risacher assists)",
+    "period": 1,
+    "clock": "6:23"
+   },
+   {
+    "x": 28,
+    "y": 2,
+    "made": false,
+    "value": 0,
+    "type": "Cutting Layup Shot",
+    "text": "Daniel Gafford misses layup",
+    "period": 2,
+    "clock": "11:17"
+   },
+   {
+    "x": 25,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Dunk Shot",
+    "text": "Daniel Gafford makes 1-foot dunk (Kyrie Irving assists)",
+    "period": 3,
+    "clock": "10:13"
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "made": false,
+    "value": 0,
+    "type": "Tip Dunk Shot",
+    "text": "Daniel Gafford misses tip in dunk",
+    "period": 3,
+    "clock": "7:48"
+   },
+   {
+    "x": 23,
+    "y": 26,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Daniel Gafford makes 25-foot three point jumper (Kyrie Irving assists)",
+    "period": 3,
+    "clock": "7:25"
+   },
+   {
+    "x": 26,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Layup Shot",
+    "text": "Daniel Gafford makes 1-foot layup (P.J. Washington assists)",
+    "period": 3,
+    "clock": "1:38"
+   },
+   {
+    "x": 24,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Dunk Shot",
+    "text": "Daniel Gafford makes 1-foot dunk (Cooper Flagg assists)",
+    "period": 3,
+    "clock": "39.5"
+   },
+   {
+    "x": 25,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Layup Shot",
+    "text": "Daniel Gafford makes layup",
+    "period": 3,
+    "clock": "16.1"
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "made": false,
+    "value": 0,
+    "type": "Tip Shot",
+    "text": "Daniel Gafford misses tip shot",
+    "period": 4,
+    "clock": "11:49"
+   },
+   {
+    "x": 28,
+    "y": 3,
+    "made": false,
+    "value": 0,
+    "type": "Cutting Layup Shot",
+    "text": "Daniel Gafford misses layup",
+    "period": 4,
+    "clock": "10:36"
+   },
+   {
+    "x": 26,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Alley Oop Dunk Shot",
+    "text": "Daniel Gafford makes 1-foot alley oop dunk (Kyrie Irving assists)",
+    "period": 4,
+    "clock": "1:05"
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Tip Dunk Shot",
+    "text": "Daniel Gafford makes tip in dunk",
+    "period": 4,
+    "clock": "16.4"
+   },
+   {
+    "x": 25,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Layup Shot Putback",
+    "text": "Daniel Gafford makes two point shot",
+    "period": 4,
+    "clock": "6.6"
+   }
+  ],
+  "ft_made": 5,
+  "ft_att": 8
+ }
+}

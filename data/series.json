@@ -1,5 +1,5 @@
 {
- "n": 28,
+ "n": 29,
  "days": {
   "20261107": {
    "n": 1,
@@ -184,6 +184,12 @@
    "slug": "olajuwon-2002",
    "key": "legend:20261204",
    "answer": "Hakeem Olajuwon, 2001-02 season"
+  },
+  "20261205": {
+   "n": 29,
+   "kind": "current",
+   "key": "guess:20261204",
+   "answer": "Daniel Gafford (DAL), 32 pts vs his usual 9.5"
   }
  },
  "used": [

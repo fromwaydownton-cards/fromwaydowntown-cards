@@ -1,0 +1,27 @@
+{
+ "date": "20261205",
+ "games": [
+  {
+   "id": "401909452",
+   "start": "2026-12-06T00:30Z",
+   "final": false,
+   "status": "12/5 - 7:30 PM EST",
+   "home": "DET",
+   "away": "BOS",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401909453",
+   "start": "2026-12-06T03:00Z",
+   "final": false,
+   "status": "12/5 - 10:00 PM EST",
+   "home": "POR",
+   "away": "MEM",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}
