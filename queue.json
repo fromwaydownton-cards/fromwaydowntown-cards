@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "guess:20261130",
-      "kind": "guess",
-      "test": false,
-      "folder": "cards/guess/20261130-guess.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261130-guess.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #25. 33 points last night from a guy who usually scores 13.6. Who is it?\n\nLast time's answer: Kobe Bryant, 60 pts on Apr 13, 2016. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-12-01T20:00:00-06:00",
-      "title": "Guess the player #25",
-      "queued_at": "2026-12-01T22:14:09+00:00",
-      "subject": "current",
-      "n": 25,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261130-guess.mp4"
-      ]
-    },
-    {
       "key": "legend:20261202",
       "kind": "legend",
       "test": false,
