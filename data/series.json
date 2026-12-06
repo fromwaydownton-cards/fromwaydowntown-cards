@@ -1,5 +1,5 @@
 {
- "n": 29,
+ "n": 30,
  "days": {
   "20261107": {
    "n": 1,
@@ -190,6 +190,13 @@
    "kind": "current",
    "key": "guess:20261204",
    "answer": "Daniel Gafford (DAL), 32 pts vs his usual 9.5"
+  },
+  "20261206": {
+   "n": 30,
+   "kind": "legend",
+   "slug": "curry-62",
+   "key": "legend:20261206",
+   "answer": "Stephen Curry, 62 pts on Jan 3, 2021"
   }
  },
  "used": [
@@ -208,6 +215,7 @@
   "durant-2014",
   "kobe-60",
   "harden-61",
-  "olajuwon-2002"
+  "olajuwon-2002",
+  "curry-62"
  ]
 }
