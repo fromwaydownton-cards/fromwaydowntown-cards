@@ -1,5 +1,5 @@
 {
- "n": 30,
+ "n": 31,
  "days": {
   "20261107": {
    "n": 1,
@@ -197,6 +197,13 @@
    "slug": "curry-62",
    "key": "legend:20261206",
    "answer": "Stephen Curry, 62 pts on Jan 3, 2021"
+  },
+  "20261207": {
+   "n": 31,
+   "kind": "legend",
+   "slug": "embiid-70",
+   "key": "legend:20261207",
+   "answer": "Joel Embiid, 70 pts on Jan 22, 2024"
   }
  },
  "used": [
@@ -216,6 +223,7 @@
   "kobe-60",
   "harden-61",
   "olajuwon-2002",
-  "curry-62"
+  "curry-62",
+  "embiid-70"
  ]
 }
