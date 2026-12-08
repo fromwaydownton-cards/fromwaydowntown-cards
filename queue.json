@@ -107,6 +107,25 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261207-legend.mp4"
       ]
+    },
+    {
+      "key": "guess:20261207",
+      "kind": "guess",
+      "test": false,
+      "folder": "cards/guess/20261207-guess.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261207-guess.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #32. 54 points last night from a guy who usually scores 18.1. Who is it?\n\nLast time's answer: Joel Embiid, 70 pts on Jan 22, 2024. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-08T20:00:00-06:00",
+      "title": "Guess the player #32",
+      "queued_at": "2026-12-08T03:57:13+00:00",
+      "subject": "current",
+      "n": 32,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261207-guess.mp4"
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "n": 31,
+ "n": 32,
  "days": {
   "20261107": {
    "n": 1,
@@ -204,6 +204,12 @@
    "slug": "embiid-70",
    "key": "legend:20261207",
    "answer": "Joel Embiid, 70 pts on Jan 22, 2024"
+  },
+  "20261208": {
+   "n": 32,
+   "kind": "current",
+   "key": "guess:20261207",
+   "answer": "Scottie Barnes (TOR), 54 pts vs his usual 18.1"
   }
  },
  "used": [
