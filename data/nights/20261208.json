@@ -1,0 +1,27 @@
+{
+ "date": "20261208",
+ "games": [
+  {
+   "id": "401937079",
+   "start": "2026-12-09T00:00Z",
+   "final": false,
+   "status": "12/8 - 7:00 PM EST",
+   "home": "ATL",
+   "away": "BOS",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401937080",
+   "start": "2026-12-09T02:30Z",
+   "final": false,
+   "status": "12/8 - 9:30 PM EST",
+   "home": "MEM",
+   "away": "SAS",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}
