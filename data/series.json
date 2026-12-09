@@ -1,5 +1,5 @@
 {
- "n": 32,
+ "n": 33,
  "days": {
   "20261107": {
    "n": 1,
@@ -210,6 +210,13 @@
    "kind": "current",
    "key": "guess:20261207",
    "answer": "Scottie Barnes (TOR), 54 pts vs his usual 18.1"
+  },
+  "20261209": {
+   "n": 33,
+   "kind": "legend",
+   "slug": "payton-2002",
+   "key": "legend:20261209",
+   "answer": "Gary Payton, 2001-02 season"
   }
  },
  "used": [
@@ -230,6 +237,7 @@
   "harden-61",
   "olajuwon-2002",
   "curry-62",
-  "embiid-70"
+  "embiid-70",
+  "payton-2002"
  ]
 }

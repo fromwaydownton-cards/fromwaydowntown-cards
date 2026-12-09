@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "legend:20261206",
-      "kind": "legend",
-      "test": false,
-      "folder": "cards/guess/20261206-legend.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261206-legend.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #30. 62 points in one game. Here's every shot. Who did it?\n\nLast time's answer: Daniel Gafford (DAL), 32 pts vs his usual 9.5. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-12-06T20:00:00-06:00",
-      "title": "Guess the player #30",
-      "queued_at": "2026-12-06T07:46:36+00:00",
-      "subject": "curry-62",
-      "n": 30,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261206-legend.mp4"
-      ]
-    },
-    {
       "key": "weekly:20261206",
       "kind": "weekly",
       "test": false,
@@ -106,6 +87,25 @@
       "n": 32,
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261207-guess.mp4"
+      ]
+    },
+    {
+      "key": "legend:20261209",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261209-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261209-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #33. His shot chart from the 2001-02 season: 22.1 points a game. Who is it?\n\nLast time's answer: Scottie Barnes (TOR), 54 pts vs his usual 18.1. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-09T20:00:00-06:00",
+      "title": "Guess the player #33",
+      "queued_at": "2026-12-09T12:57:11+00:00",
+      "subject": "payton-2002",
+      "n": 33,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261209-legend.mp4"
       ]
     }
   ]
