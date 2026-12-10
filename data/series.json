@@ -1,5 +1,5 @@
 {
- "n": 33,
+ "n": 34,
  "days": {
   "20261107": {
    "n": 1,
@@ -217,6 +217,13 @@
    "slug": "payton-2002",
    "key": "legend:20261209",
    "answer": "Gary Payton, 2001-02 season"
+  },
+  "20261210": {
+   "n": 34,
+   "kind": "legend",
+   "slug": "cp3-2008",
+   "key": "legend:20261210",
+   "answer": "Chris Paul, 2007-08 season"
   }
  },
  "used": [
@@ -238,6 +245,7 @@
   "olajuwon-2002",
   "curry-62",
   "embiid-70",
-  "payton-2002"
+  "payton-2002",
+  "cp3-2008"
  ]
 }
