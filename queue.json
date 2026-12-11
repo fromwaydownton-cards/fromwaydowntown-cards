@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "guess:20261207",
-      "kind": "guess",
-      "test": false,
-      "folder": "cards/guess/20261207-guess.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261207-guess.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #32. 54 points last night from a guy who usually scores 18.1. Who is it?\n\nLast time's answer: Joel Embiid, 70 pts on Jan 22, 2024. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-12-08T20:00:00-06:00",
-      "title": "Guess the player #32",
-      "queued_at": "2026-12-08T03:57:13+00:00",
-      "subject": "current",
-      "n": 32,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261207-guess.mp4"
-      ]
-    },
-    {
       "key": "legend:20261209",
       "kind": "legend",
       "test": false,
@@ -55,6 +36,25 @@
       "n": 34,
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261210-legend.mp4"
+      ]
+    },
+    {
+      "key": "legend:20261211",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261211-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261211-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #35. His shot chart from the 2002-03 season: 32.1 points a game. Who is it?\n\nLast time's answer: Chris Paul, 2007-08 season. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-11T20:00:00-06:00",
+      "title": "Guess the player #35",
+      "queued_at": "2026-12-11T09:46:34+00:00",
+      "subject": "tmac-2003",
+      "n": 35,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261211-legend.mp4"
       ]
     }
   ]

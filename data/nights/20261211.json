@@ -1,0 +1,17 @@
+{
+ "date": "20261211",
+ "games": [
+  {
+   "id": "401909456",
+   "start": "2026-12-12T01:00Z",
+   "final": false,
+   "status": "12/11 - 8:00 PM EST",
+   "home": "BOS",
+   "away": "SAS",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}

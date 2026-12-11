@@ -1,5 +1,5 @@
 {
- "n": 34,
+ "n": 35,
  "days": {
   "20261107": {
    "n": 1,
@@ -224,6 +224,13 @@
    "slug": "cp3-2008",
    "key": "legend:20261210",
    "answer": "Chris Paul, 2007-08 season"
+  },
+  "20261211": {
+   "n": 35,
+   "kind": "legend",
+   "slug": "tmac-2003",
+   "key": "legend:20261211",
+   "answer": "Tracy McGrady, 2002-03 season"
   }
  },
  "used": [
@@ -246,6 +253,7 @@
   "curry-62",
   "embiid-70",
   "payton-2002",
-  "cp3-2008"
+  "cp3-2008",
+  "tmac-2003"
  ]
 }
