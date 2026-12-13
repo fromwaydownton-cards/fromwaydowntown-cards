@@ -37,6 +37,25 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261211-legend.mp4"
       ]
+    },
+    {
+      "key": "legend:20261213",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261213-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261213-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #36. 60 points in one game. Here's every shot. Who did it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-13T20:00:00-06:00",
+      "title": "Guess the player #36",
+      "queued_at": "2026-12-13T07:04:19+00:00",
+      "subject": "kat-60",
+      "n": 36,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261213-legend.mp4"
+      ]
     }
   ]
 }

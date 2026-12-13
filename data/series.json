@@ -1,5 +1,5 @@
 {
- "n": 35,
+ "n": 36,
  "days": {
   "20261107": {
    "n": 1,
@@ -231,6 +231,13 @@
    "slug": "tmac-2003",
    "key": "legend:20261211",
    "answer": "Tracy McGrady, 2002-03 season"
+  },
+  "20261213": {
+   "n": 36,
+   "kind": "legend",
+   "slug": "kat-60",
+   "key": "legend:20261213",
+   "answer": "Karl-Anthony Towns, 60 pts on Mar 14, 2022"
   }
  },
  "used": [
@@ -254,6 +261,7 @@
   "embiid-70",
   "payton-2002",
   "cp3-2008",
-  "tmac-2003"
+  "tmac-2003",
+  "kat-60"
  ]
 }
