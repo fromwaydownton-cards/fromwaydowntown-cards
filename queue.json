@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "legend:20261211",
-      "kind": "legend",
-      "test": false,
-      "folder": "cards/guess/20261211-legend.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261211-legend.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #35. His shot chart from the 2002-03 season: 32.1 points a game. Who is it?\n\nLast time's answer: Chris Paul, 2007-08 season. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-12-11T20:00:00-06:00",
-      "title": "Guess the player #35",
-      "queued_at": "2026-12-11T09:46:34+00:00",
-      "subject": "tmac-2003",
-      "n": 35,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261211-legend.mp4"
-      ]
-    },
-    {
       "key": "legend:20261213",
       "kind": "legend",
       "test": false,
@@ -36,6 +17,76 @@
       "n": 36,
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261213-legend.mp4"
+      ]
+    },
+    {
+      "key": "weekly:20261213",
+      "kind": "weekly",
+      "test": false,
+      "folder": "cards/weekly/20261207-20261213-1.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261207-20261213-1.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261207-20261213-2.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261207-20261213-3.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261207-20261213-4.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261207-20261213-5.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261207-20261213-6.jpg"
+      ],
+      "caption": "Victor Wembanyama led the league with 37.0 points a game this week. Who had the best week?\n\nNBA weekly leaders, Dec 7-13 (per game, min 2 games).\n\nPoints: Victor Wembanyama (SAS) 37.0 PPG\nRebounds: Victor Wembanyama (SAS) 14.3 RPG\nAssists: Alperen Sengun (HOU) 11.0 APG\nSteals: Dyson Daniels (ATL) 3.5 SPG\nBlocks: Anthony Davis (WAS) 4.0 BPG\nThrees Made: Bones Hyland (MIN) 6.5 3PM\n\nDrop your pick in the comments. Follow for Guess the Player every night.\n\n#NBA #NBAStats #hoops #basketball",
+      "carousel_on": [
+        "facebook",
+        "instagram"
+      ],
+      "first_comment": "Best week? Vote \ud83d\udc47 1) Wembanyama  2) Wembanyama  3) Sengun",
+      "post_at": "2026-12-14T12:00:00-06:00",
+      "title": "NBA weekly leaders Dec 7-13",
+      "week": [
+        "20261207",
+        "20261213"
+      ],
+      "queued_at": "2026-12-14T10:16:37+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261213-weekly.mp4"
+      ]
+    },
+    {
+      "key": "mvp:20261213",
+      "kind": "mvp",
+      "test": false,
+      "folder": "cards/mvp/20261207-20261213.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/mvp/20261207-20261213.jpg"
+      ],
+      "caption": "MVP LADDER, week of Dec 7-Dec 13. Is Wembanyama really No. 1?\n\n1. Victor Wembanyama (SAS) 37.0 PPG, on/off +44, team 21-5\n2. Scottie Barnes (TOR) 35.0 PPG, on/off +36, team 10-14\n3. Karl-Anthony Towns (NYK) 24.0 PPG, on/off +53, team 13-12\n4. Kevin Durant (HOU) 29.5 PPG, on/off +33, team 19-6\n5. Stephen Curry (GSW) 31.3 PPG, on/off +20, team 14-10\n\nRanked by Game Score, on/off impact and team record. Who's too high? Who's missing?\n\n#NBA #MVP #NBAStats #hoops #basketball",
+      "first_comment": "Your top 5? Drop it below \ud83d\udc47",
+      "post_at": "2026-12-14T17:00:00-06:00",
+      "week": [
+        "20261207",
+        "20261213"
+      ],
+      "title": "MVP ladder Dec 7-Dec 13",
+      "queued_at": "2026-12-14T10:16:39+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261213-mvp.mp4"
+      ]
+    },
+    {
+      "key": "legend:20261214",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261214-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261214-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #37. His shot chart from the 2000-01 season: 31.1 points a game. Who is it?\n\nLast time's answer: Karl-Anthony Towns, 60 pts on Mar 14, 2022. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-14T20:00:00-06:00",
+      "title": "Guess the player #37",
+      "queued_at": "2026-12-14T10:19:27+00:00",
+      "subject": "iverson-2001",
+      "n": 37,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261214-legend.mp4"
       ]
     }
   ]

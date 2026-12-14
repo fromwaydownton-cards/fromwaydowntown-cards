@@ -1,5 +1,5 @@
 {
- "n": 36,
+ "n": 37,
  "days": {
   "20261107": {
    "n": 1,
@@ -238,6 +238,13 @@
    "slug": "kat-60",
    "key": "legend:20261213",
    "answer": "Karl-Anthony Towns, 60 pts on Mar 14, 2022"
+  },
+  "20261214": {
+   "n": 37,
+   "kind": "legend",
+   "slug": "iverson-2001",
+   "key": "legend:20261214",
+   "answer": "Allen Iverson, 2000-01 season"
   }
  },
  "used": [
@@ -262,6 +269,7 @@
   "payton-2002",
   "cp3-2008",
   "tmac-2003",
-  "kat-60"
+  "kat-60",
+  "iverson-2001"
  ]
 }
