@@ -1,0 +1,322 @@
+{
+ "pick": {
+  "id": "4903027",
+  "name": "Cedric Coward",
+  "team": "MEM",
+  "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+  "pts": 44,
+  "reb": 6,
+  "ast": 6,
+  "stl": 2,
+  "blk": 0,
+  "tov": 1,
+  "fgm": 16,
+  "fga": 26,
+  "tpm": 4,
+  "tpa": 10,
+  "pm": 19,
+  "ftm": 8,
+  "fta": 10,
+  "pf": 2,
+  "min": 36,
+  "oreb": 2,
+  "dreb": 4,
+  "game": "401910110",
+  "normal": 13.6,
+  "normal_src": "last season",
+  "jump": 30.4
+ },
+ "shots": {
+  "player": {
+   "id": "4903027",
+   "name": "Cedric Coward",
+   "team": "MEM",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+   "pts": 44,
+   "reb": 6,
+   "ast": 6,
+   "stl": 2,
+   "blk": 0,
+   "tov": 1,
+   "fgm": 16,
+   "fga": 26,
+   "tpm": 4,
+   "tpa": 10,
+   "pm": 19,
+   "ftm": 8,
+   "fta": 10,
+   "pf": 2,
+   "min": 36,
+   "oreb": 2,
+   "dreb": 4,
+   "game": "401910110",
+   "normal": 13.6,
+   "normal_src": "last season",
+   "jump": 30.4
+  },
+  "shots": [
+   {
+    "x": 26,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "Cedric Coward makes driving layup (Jaylen Wells assists)",
+    "period": 1,
+    "clock": "10:29"
+   },
+   {
+    "x": 5,
+    "y": 13,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Cedric Coward makes 24-foot three point jumper (Kris Murray assists)",
+    "period": 1,
+    "clock": "9:06"
+   },
+   {
+    "x": 26,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Running Layup Shot",
+    "text": "Cedric Coward makes running layup (Jaylen Wells assists)",
+    "period": 1,
+    "clock": "8:51"
+   },
+   {
+    "x": 9,
+    "y": 18,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Cedric Coward misses 24-foot three point pullup jump shot",
+    "period": 1,
+    "clock": "6:50"
+   },
+   {
+    "x": 23,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "Cedric Coward makes driving layup",
+    "period": 1,
+    "clock": "3:34"
+   },
+   {
+    "x": 20,
+    "y": 25,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "Cedric Coward makes 24-foot three pointer (Zach Edey assists)",
+    "period": 1,
+    "clock": "47.9"
+   },
+   {
+    "x": 27,
+    "y": 5,
+    "made": true,
+    "value": 2,
+    "type": "Running Finger Roll Layup",
+    "text": "Cedric Coward makes two point shot (Zach Edey assists)",
+    "period": 1,
+    "clock": "0.2"
+   },
+   {
+    "x": 27,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Layup Shot Putback",
+    "text": "Cedric Coward makes two point shot",
+    "period": 2,
+    "clock": "11:38"
+   },
+   {
+    "x": 11,
+    "y": 8,
+    "made": true,
+    "value": 2,
+    "type": "Pullup Jump Shot",
+    "text": "Cedric Coward makes 16-foot pullup jump shot (Jerami Grant assists)",
+    "period": 2,
+    "clock": "11:15"
+   },
+   {
+    "x": 23,
+    "y": 17,
+    "made": true,
+    "value": 2,
+    "type": "Step Back Jump Shot",
+    "text": "Cedric Coward makes 16-foot step back jumpshot",
+    "period": 2,
+    "clock": "3:29"
+   },
+   {
+    "x": 18,
+    "y": 5,
+    "made": true,
+    "value": 2,
+    "type": "Turnaround Fade Away Jump Shot",
+    "text": "Cedric Coward makes 7-foot two point shot",
+    "period": 2,
+    "clock": "2:54"
+   },
+   {
+    "x": 40,
+    "y": 21,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Cedric Coward misses 25-foot three point pullup jump shot",
+    "period": 2,
+    "clock": "1:52"
+   },
+   {
+    "x": 33,
+    "y": 24,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Cedric Coward misses 25-foot three point pullup jump shot",
+    "period": 2,
+    "clock": "1.0"
+   },
+   {
+    "x": 18,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Floating Jump Shot",
+    "text": "Cedric Coward makes 7-foot floating jump shot (Kris Murray assists)",
+    "period": 3,
+    "clock": "10:35"
+   },
+   {
+    "x": 34,
+    "y": 23,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "Cedric Coward misses 24-foot three point jumper",
+    "period": 3,
+    "clock": "8:14"
+   },
+   {
+    "x": 21,
+    "y": 1,
+    "made": false,
+    "value": 0,
+    "type": "Driving Layup Shot",
+    "text": "De'Anthony Melton blocks Cedric Coward 's 4-foot driving layup",
+    "period": 3,
+    "clock": "3:31"
+   },
+   {
+    "x": 27,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Layup Shot",
+    "text": "Cedric Coward makes 2-foot layup (Javon Small assists)",
+    "period": 3,
+    "clock": "2:43"
+   },
+   {
+    "x": 18,
+    "y": 23,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Cedric Coward misses 23-foot three point pullup jump shot",
+    "period": 3,
+    "clock": "0.0"
+   },
+   {
+    "x": 24,
+    "y": 5,
+    "made": true,
+    "value": 2,
+    "type": "Driving Floating Jump Shot",
+    "text": "Cedric Coward makes 4-foot driving floating jump shot (Jerami Grant assists)",
+    "period": 4,
+    "clock": "11:20"
+   },
+   {
+    "x": 14,
+    "y": 22,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Cedric Coward makes 25-foot three point jumper (Cam Spencer assists)",
+    "period": 4,
+    "clock": "9:49"
+   },
+   {
+    "x": 11,
+    "y": 21,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Cedric Coward misses 24-foot three point pullup jump shot",
+    "period": 4,
+    "clock": "9:03"
+   },
+   {
+    "x": 31,
+    "y": 11,
+    "made": true,
+    "value": 2,
+    "type": "Floating Jump Shot",
+    "text": "Cedric Coward makes 11-foot floating jump shot",
+    "period": 4,
+    "clock": "8:59"
+   },
+   {
+    "x": 15,
+    "y": 23,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Cedric Coward makes 24-foot three point jumper (Kris Murray assists)",
+    "period": 4,
+    "clock": "8:17"
+   },
+   {
+    "x": 28,
+    "y": 2,
+    "made": false,
+    "value": 0,
+    "type": "Driving Layup Shot",
+    "text": "Stephen Curry blocks Cedric Coward 's 3-foot driving layup",
+    "period": 4,
+    "clock": "5:21"
+   },
+   {
+    "x": 20,
+    "y": 11,
+    "made": false,
+    "value": 0,
+    "type": "Floating Jump Shot",
+    "text": "Cedric Coward misses 11-foot floating jump shot",
+    "period": 4,
+    "clock": "2:37"
+   },
+   {
+    "x": 30,
+    "y": 16,
+    "made": false,
+    "value": 0,
+    "type": "Turnaround Fade Away Jump Shot",
+    "text": "Cedric Coward misses 16-foot two point shot",
+    "period": 4,
+    "clock": "1:36"
+   }
+  ],
+  "ft_made": 8,
+  "ft_att": 10
+ }
+}

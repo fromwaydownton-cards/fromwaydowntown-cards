@@ -1,5 +1,5 @@
 {
- "n": 37,
+ "n": 38,
  "days": {
   "20261107": {
    "n": 1,
@@ -245,6 +245,12 @@
    "slug": "iverson-2001",
    "key": "legend:20261214",
    "answer": "Allen Iverson, 2000-01 season"
+  },
+  "20261215": {
+   "n": 38,
+   "kind": "current",
+   "key": "guess:20261214",
+   "answer": "Cedric Coward (MEM), 44 pts vs his usual 13.6"
   }
  },
  "used": [

@@ -1,0 +1,27 @@
+{
+ "date": "20261215",
+ "games": [
+  {
+   "id": "401910115",
+   "start": "2026-12-16T01:00Z",
+   "final": false,
+   "status": "12/15 - 8:00 PM EST",
+   "home": "CLE",
+   "away": "SAS",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910116",
+   "start": "2026-12-16T04:00Z",
+   "final": false,
+   "status": "12/15 - 11:00 PM EST",
+   "home": "POR",
+   "away": "DEN",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}
