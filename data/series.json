@@ -1,5 +1,5 @@
 {
- "n": 38,
+ "n": 39,
  "days": {
   "20261107": {
    "n": 1,
@@ -251,6 +251,13 @@
    "kind": "current",
    "key": "guess:20261214",
    "answer": "Cedric Coward (MEM), 44 pts vs his usual 13.6"
+  },
+  "20261216": {
+   "n": 39,
+   "kind": "legend",
+   "slug": "stockton-2003",
+   "key": "legend:20261216",
+   "answer": "John Stockton, 2002-03 season"
   }
  },
  "used": [
@@ -276,6 +283,7 @@
   "cp3-2008",
   "tmac-2003",
   "kat-60",
-  "iverson-2001"
+  "iverson-2001",
+  "stockton-2003"
  ]
 }
