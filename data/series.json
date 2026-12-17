@@ -1,5 +1,5 @@
 {
- "n": 39,
+ "n": 40,
  "days": {
   "20261107": {
    "n": 1,
@@ -258,6 +258,12 @@
    "slug": "stockton-2003",
    "key": "legend:20261216",
    "answer": "John Stockton, 2002-03 season"
+  },
+  "20261217": {
+   "n": 40,
+   "kind": "current",
+   "key": "guess:20261216",
+   "answer": "Kelly Oubre Jr. (IND), 33 pts vs his usual 14.1"
   }
  },
  "used": [

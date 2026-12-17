@@ -107,6 +107,25 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261216-legend.mp4"
       ]
+    },
+    {
+      "key": "guess:20261216",
+      "kind": "guess",
+      "test": false,
+      "folder": "cards/guess/20261216-guess.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261216-guess.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #40. 33 points last night from a guy who usually scores 14.1. Who is it?\n\nLast time's answer: John Stockton, 2002-03 season. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-17T20:00:00-06:00",
+      "title": "Guess the player #40",
+      "queued_at": "2026-12-17T08:49:51+00:00",
+      "subject": "current",
+      "n": 40,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261216-guess.mp4"
+      ]
     }
   ]
 }

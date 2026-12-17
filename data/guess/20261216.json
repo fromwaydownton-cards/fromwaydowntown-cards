@@ -1,0 +1,252 @@
+{
+ "pick": {
+  "id": "3133603",
+  "name": "Kelly Oubre Jr.",
+  "team": "IND",
+  "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133603.png",
+  "pts": 33,
+  "reb": 2,
+  "ast": 1,
+  "stl": 0,
+  "blk": 0,
+  "tov": 0,
+  "fgm": 12,
+  "fga": 18,
+  "tpm": 8,
+  "tpa": 12,
+  "pm": 13,
+  "ftm": 1,
+  "fta": 1,
+  "pf": 1,
+  "min": 30,
+  "oreb": 0,
+  "dreb": 2,
+  "game": "401910120",
+  "normal": 14.1,
+  "normal_src": "last season",
+  "jump": 18.9
+ },
+ "shots": {
+  "player": {
+   "id": "3133603",
+   "name": "Kelly Oubre Jr.",
+   "team": "IND",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133603.png",
+   "pts": 33,
+   "reb": 2,
+   "ast": 1,
+   "stl": 0,
+   "blk": 0,
+   "tov": 0,
+   "fgm": 12,
+   "fga": 18,
+   "tpm": 8,
+   "tpa": 12,
+   "pm": 13,
+   "ftm": 1,
+   "fta": 1,
+   "pf": 1,
+   "min": 30,
+   "oreb": 0,
+   "dreb": 2,
+   "game": "401910120",
+   "normal": 14.1,
+   "normal_src": "last season",
+   "jump": 18.9
+  },
+  "shots": [
+   {
+    "x": 48,
+    "y": 2,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. makes 23-foot three point jumper (Ivica Zubac assists)",
+    "period": 1,
+    "clock": "4:19"
+   },
+   {
+    "x": 33,
+    "y": 4,
+    "made": false,
+    "value": 0,
+    "type": "Running Pullup Jump Shot",
+    "text": "Kelly Oubre Jr. misses running pullup jump shot",
+    "period": 1,
+    "clock": "50.6"
+   },
+   {
+    "x": 22,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Dunk Shot",
+    "text": "Kelly Oubre Jr. makes 3-foot dunk (Andrew Nembhard assists)",
+    "period": 1,
+    "clock": "8.0"
+   },
+   {
+    "x": 48,
+    "y": 13,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. misses 26-foot three point jumper",
+    "period": 2,
+    "clock": "10:48"
+   },
+   {
+    "x": 27,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "Kelly Oubre Jr. makes driving layup (Tyrese Haliburton assists)",
+    "period": 2,
+    "clock": "10:23"
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. misses 23-foot three point jumper",
+    "period": 2,
+    "clock": "9:11"
+   },
+   {
+    "x": 27,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Layup Shot",
+    "text": "Kelly Oubre Jr. makes 2-foot layup (Tyrese Haliburton assists)",
+    "period": 2,
+    "clock": "3:17"
+   },
+   {
+    "x": 48,
+    "y": 4,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. makes 22-foot three point jumper (Andrew Nembhard assists)",
+    "period": 2,
+    "clock": "2:59"
+   },
+   {
+    "x": 2,
+    "y": 14,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "Kelly Oubre Jr. makes 26-foot three pointer (Tyrese Haliburton assists)",
+    "period": 2,
+    "clock": "1:55"
+   },
+   {
+    "x": 44,
+    "y": 20,
+    "made": true,
+    "value": 3,
+    "type": "Running Pullup Jump Shot",
+    "text": "Kelly Oubre Jr. makes 26-foot running pullup jump shot (Andrew Nembhard assists)",
+    "period": 2,
+    "clock": "1:36"
+   },
+   {
+    "x": 49,
+    "y": 0,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. makes 24-foot three point jumper (Pascal Siakam assists)",
+    "period": 3,
+    "clock": "5:38"
+   },
+   {
+    "x": 24,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Running Layup Shot",
+    "text": "Kelly Oubre Jr. makes running layup (T.J. McConnell assists)",
+    "period": 3,
+    "clock": "4:25"
+   },
+   {
+    "x": 6,
+    "y": 17,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. makes 25-foot three point jumper (Jalen Slawson assists)",
+    "period": 3,
+    "clock": "3:57"
+   },
+   {
+    "x": 46,
+    "y": 17,
+    "made": true,
+    "value": 3,
+    "type": "Running Pullup Jump Shot",
+    "text": "Kelly Oubre Jr. makes 26-foot running pullup jump shot (T.J. McConnell assists)",
+    "period": 3,
+    "clock": "3:14"
+   },
+   {
+    "x": 50,
+    "y": 0,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. misses 24-foot three point jumper",
+    "period": 3,
+    "clock": "2:40"
+   },
+   {
+    "x": 50,
+    "y": 41,
+    "made": false,
+    "value": 0,
+    "type": "Heave Jump Shot",
+    "text": "Kelly Oubre Jr. misses heave jump shot",
+    "period": 3,
+    "clock": "0.0"
+   },
+   {
+    "x": 32,
+    "y": 26,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. makes 26-foot three point jumper (Andrew Nembhard assists)",
+    "period": 4,
+    "clock": "9:52"
+   },
+   {
+    "x": 22,
+    "y": 25,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "Kelly Oubre Jr. misses 24-foot three point jumper",
+    "period": 4,
+    "clock": "6:13"
+   },
+   {
+    "x": 26,
+    "y": 7,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Jump Shot",
+    "text": "Malevy Leons blocks Kelly Oubre Jr.'s driving floating jump shot",
+    "period": 4,
+    "clock": "2:06"
+   }
+  ],
+  "ft_made": 1,
+  "ft_att": 1
+ }
+}
