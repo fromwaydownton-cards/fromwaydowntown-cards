@@ -1,5 +1,5 @@
 {
- "n": 40,
+ "n": 41,
  "days": {
   "20261107": {
    "n": 1,
@@ -264,6 +264,13 @@
    "kind": "current",
    "key": "guess:20261216",
    "answer": "Kelly Oubre Jr. (IND), 33 pts vs his usual 14.1"
+  },
+  "20261218": {
+   "n": 41,
+   "kind": "legend",
+   "slug": "lebron-61",
+   "key": "legend:20261218",
+   "answer": "LeBron James, 61 pts on Mar 3, 2014"
   }
  },
  "used": [
@@ -290,6 +297,7 @@
   "tmac-2003",
   "kat-60",
   "iverson-2001",
-  "stockton-2003"
+  "stockton-2003",
+  "lebron-61"
  ]
 }

@@ -1,0 +1,127 @@
+{
+ "date": "20261218",
+ "games": [
+  {
+   "id": "401910133",
+   "start": "2026-12-19T00:00Z",
+   "final": false,
+   "status": "12/18 - 7:00 PM EST",
+   "home": "CHA",
+   "away": "OKC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910135",
+   "start": "2026-12-19T00:00Z",
+   "final": false,
+   "status": "12/18 - 7:00 PM EST",
+   "home": "WAS",
+   "away": "NYK",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910139",
+   "start": "2026-12-19T00:00Z",
+   "final": false,
+   "status": "12/18 - 7:00 PM EST",
+   "home": "TOR",
+   "away": "GSW",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910136",
+   "start": "2026-12-19T00:30Z",
+   "final": false,
+   "status": "12/18 - 7:30 PM EST",
+   "home": "BOS",
+   "away": "UTA",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910137",
+   "start": "2026-12-19T00:30Z",
+   "final": false,
+   "status": "12/18 - 7:30 PM EST",
+   "home": "BKN",
+   "away": "ORL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910138",
+   "start": "2026-12-19T00:30Z",
+   "final": false,
+   "status": "12/18 - 7:30 PM EST",
+   "home": "DET",
+   "away": "CLE",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910134",
+   "start": "2026-12-19T01:00Z",
+   "final": false,
+   "status": "12/18 - 8:00 PM EST",
+   "home": "MIA",
+   "away": "LAC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910140",
+   "start": "2026-12-19T01:00Z",
+   "final": false,
+   "status": "12/18 - 8:00 PM EST",
+   "home": "MEM",
+   "away": "HOU",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910141",
+   "start": "2026-12-19T01:00Z",
+   "final": false,
+   "status": "12/18 - 8:00 PM EST",
+   "home": "MIL",
+   "away": "PHX",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910142",
+   "start": "2026-12-19T01:00Z",
+   "final": false,
+   "status": "12/18 - 8:00 PM EST",
+   "home": "MIN",
+   "away": "LAL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910143",
+   "start": "2026-12-19T01:00Z",
+   "final": false,
+   "status": "12/18 - 8:00 PM EST",
+   "home": "NOP",
+   "away": "SAC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910144",
+   "start": "2026-12-19T01:00Z",
+   "final": false,
+   "status": "12/18 - 8:00 PM EST",
+   "home": "SAS",
+   "away": "CHI",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}
