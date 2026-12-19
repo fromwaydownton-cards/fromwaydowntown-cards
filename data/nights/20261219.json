@@ -1,0 +1,47 @@
+{
+ "date": "20261219",
+ "games": [
+  {
+   "id": "401910145",
+   "start": "2026-12-19T23:00Z",
+   "final": false,
+   "status": "12/19 - 6:00 PM EST",
+   "home": "CHA",
+   "away": "POR",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910146",
+   "start": "2026-12-20T00:00Z",
+   "final": false,
+   "status": "12/19 - 7:00 PM EST",
+   "home": "ATL",
+   "away": "ORL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910147",
+   "start": "2026-12-20T01:00Z",
+   "final": false,
+   "status": "12/19 - 8:00 PM EST",
+   "home": "DAL",
+   "away": "CHI",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910148",
+   "start": "2026-12-20T02:00Z",
+   "final": false,
+   "status": "12/19 - 9:00 PM EST",
+   "home": "DEN",
+   "away": "LAL",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}

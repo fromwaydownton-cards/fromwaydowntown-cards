@@ -1,5 +1,5 @@
 {
- "n": 41,
+ "n": 42,
  "days": {
   "20261107": {
    "n": 1,
@@ -271,6 +271,12 @@
    "slug": "lebron-61",
    "key": "legend:20261218",
    "answer": "LeBron James, 61 pts on Mar 3, 2014"
+  },
+  "20261219": {
+   "n": 42,
+   "kind": "current",
+   "key": "guess:20261218",
+   "answer": "Jalen Suggs (ORL), 45 pts vs his usual 13.8"
   }
  },
  "used": [
