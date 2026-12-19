@@ -5,121 +5,121 @@
    "id": "401910133",
    "start": "2026-12-19T00:00Z",
    "final": false,
-   "status": "12/18 - 7:00 PM EST",
+   "status": "1:06 - 4th",
    "home": "CHA",
    "away": "OKC",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 120,
+   "away_score": 109
   },
   {
    "id": "401910135",
    "start": "2026-12-19T00:00Z",
    "final": false,
-   "status": "12/18 - 7:00 PM EST",
+   "status": "1:22 - 4th",
    "home": "WAS",
    "away": "NYK",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 104,
+   "away_score": 98
   },
   {
    "id": "401910139",
    "start": "2026-12-19T00:00Z",
    "final": false,
-   "status": "12/18 - 7:00 PM EST",
+   "status": "8:09 - 4th",
    "home": "TOR",
    "away": "GSW",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 95,
+   "away_score": 97
   },
   {
    "id": "401910136",
    "start": "2026-12-19T00:30Z",
    "final": false,
-   "status": "12/18 - 7:30 PM EST",
+   "status": "3:00 - 3rd",
    "home": "BOS",
    "away": "UTA",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 106,
+   "away_score": 71
   },
   {
    "id": "401910137",
    "start": "2026-12-19T00:30Z",
    "final": false,
-   "status": "12/18 - 7:30 PM EST",
+   "status": "58.9 - 3rd",
    "home": "BKN",
    "away": "ORL",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 73,
+   "away_score": 73
   },
   {
    "id": "401910138",
    "start": "2026-12-19T00:30Z",
    "final": false,
-   "status": "12/18 - 7:30 PM EST",
+   "status": "2:59 - 3rd",
    "home": "DET",
    "away": "CLE",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 82,
+   "away_score": 72
   },
   {
    "id": "401910134",
    "start": "2026-12-19T01:00Z",
    "final": false,
-   "status": "12/18 - 8:00 PM EST",
+   "status": "Halftime",
    "home": "MIA",
    "away": "LAC",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 58,
+   "away_score": 53
   },
   {
    "id": "401910140",
    "start": "2026-12-19T01:00Z",
    "final": false,
-   "status": "12/18 - 8:00 PM EST",
+   "status": "Halftime",
    "home": "MEM",
    "away": "HOU",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 49,
+   "away_score": 67
   },
   {
    "id": "401910141",
    "start": "2026-12-19T01:00Z",
    "final": false,
-   "status": "12/18 - 8:00 PM EST",
+   "status": "10:45 - 3rd",
    "home": "MIL",
    "away": "PHX",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 47,
+   "away_score": 62
   },
   {
    "id": "401910142",
    "start": "2026-12-19T01:00Z",
    "final": false,
-   "status": "12/18 - 8:00 PM EST",
+   "status": "Halftime",
    "home": "MIN",
    "away": "LAL",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 60,
+   "away_score": 66
   },
   {
    "id": "401910143",
    "start": "2026-12-19T01:00Z",
    "final": false,
-   "status": "12/18 - 8:00 PM EST",
+   "status": "Halftime",
    "home": "NOP",
    "away": "SAC",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 57,
+   "away_score": 59
   },
   {
    "id": "401910144",
    "start": "2026-12-19T01:00Z",
    "final": false,
-   "status": "12/18 - 8:00 PM EST",
+   "status": "Halftime",
    "home": "SAS",
    "away": "CHI",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 50,
+   "away_score": 46
   }
  ],
  "players": [],
