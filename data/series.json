@@ -1,5 +1,5 @@
 {
- "n": 42,
+ "n": 43,
  "days": {
   "20261107": {
    "n": 1,
@@ -277,6 +277,13 @@
    "kind": "current",
    "key": "guess:20261218",
    "answer": "Jalen Suggs (ORL), 45 pts vs his usual 13.8"
+  },
+  "20261220": {
+   "n": 43,
+   "kind": "legend",
+   "slug": "deandre-2015",
+   "key": "legend:20261220",
+   "answer": "DeAndre Jordan, 2014-15 season"
   }
  },
  "used": [
@@ -304,6 +311,7 @@
   "kat-60",
   "iverson-2001",
   "stockton-2003",
-  "lebron-61"
+  "lebron-61",
+  "deandre-2015"
  ]
 }
