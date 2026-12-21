@@ -1,5 +1,5 @@
 {
- "n": 43,
+ "n": 44,
  "days": {
   "20261107": {
    "n": 1,
@@ -284,6 +284,13 @@
    "slug": "deandre-2015",
    "key": "legend:20261220",
    "answer": "DeAndre Jordan, 2014-15 season"
+  },
+  "20261221": {
+   "n": 44,
+   "kind": "legend",
+   "slug": "arenas-2007",
+   "key": "legend:20261221",
+   "answer": "Gilbert Arenas, 2006-07 season"
   }
  },
  "used": [
@@ -312,6 +319,7 @@
   "iverson-2001",
   "stockton-2003",
   "lebron-61",
-  "deandre-2015"
+  "deandre-2015",
+  "arenas-2007"
  ]
 }

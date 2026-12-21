@@ -56,6 +56,76 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261220-legend.mp4"
       ]
+    },
+    {
+      "key": "weekly:20261220",
+      "kind": "weekly",
+      "test": false,
+      "folder": "cards/weekly/20261214-20261220-1.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261214-20261220-1.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261214-20261220-2.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261214-20261220-3.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261214-20261220-4.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261214-20261220-5.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261214-20261220-6.jpg"
+      ],
+      "caption": "Luka Doncic led the league with 42.0 points a game this week. Who had the best week?\n\nNBA weekly leaders, Dec 14-20 (per game, min 2 games).\n\nPoints: Luka Doncic (LAL) 42.0 PPG\nRebounds: Domantas Sabonis (SAC) 14.7 RPG\nAssists: Cooper Flagg (DAL) 11.2 APG\nSteals: Collin Murray-Boyles (TOR) 4.0 SPG\nBlocks: Victor Wembanyama (SAS) 4.2 BPG\nThrees Made: Luka Doncic (LAL) 7.0 3PM\n\nDrop your pick in the comments. Follow for Guess the Player every night.\n\n#NBA #NBAStats #hoops #basketball",
+      "carousel_on": [
+        "facebook",
+        "instagram"
+      ],
+      "first_comment": "Best week? Vote \ud83d\udc47 1) Doncic  2) Sabonis  3) Flagg",
+      "post_at": "2026-12-21T12:00:00-06:00",
+      "title": "NBA weekly leaders Dec 14-20",
+      "week": [
+        "20261214",
+        "20261220"
+      ],
+      "queued_at": "2026-12-21T07:51:10+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261220-weekly.mp4"
+      ]
+    },
+    {
+      "key": "mvp:20261220",
+      "kind": "mvp",
+      "test": false,
+      "folder": "cards/mvp/20261214-20261220.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/mvp/20261214-20261220.jpg"
+      ],
+      "caption": "MVP LADDER, week of Dec 14-Dec 20. Is Flagg really No. 1?\n\n1. Cooper Flagg (DAL) 34.2 PPG, on/off +8, team 16-11\n2. Jayson Tatum (BOS) 35.3 PPG, on/off +22, team 21-8\n3. Giannis Antetokounmpo (MIA) 25.8 PPG, on/off +20, team 19-9\n4. Stephen Curry (GSW) 30.0 PPG, on/off +32, team 15-13\n5. Austin Reaves (LAL) 32.0 PPG, on/off +17, team 22-6\n\nRanked by Game Score, on/off impact and team record. Who's too high? Who's missing?\n\n#NBA #MVP #NBAStats #hoops #basketball",
+      "first_comment": "Your top 5? Drop it below \ud83d\udc47",
+      "post_at": "2026-12-21T17:00:00-06:00",
+      "week": [
+        "20261214",
+        "20261220"
+      ],
+      "title": "MVP ladder Dec 14-Dec 20",
+      "queued_at": "2026-12-21T07:51:11+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261220-mvp.mp4"
+      ]
+    },
+    {
+      "key": "legend:20261221",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261221-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261221-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #44. His shot chart from the 2006-07 season: 28.4 points a game. Who is it?\n\nLast time's answer: DeAndre Jordan, 2014-15 season. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-21T20:00:00-06:00",
+      "title": "Guess the player #44",
+      "queued_at": "2026-12-21T07:53:39+00:00",
+      "subject": "arenas-2007",
+      "n": 44,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261221-legend.mp4"
+      ]
     }
   ]
 }
