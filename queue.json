@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "legend:20261218",
-      "kind": "legend",
-      "test": false,
-      "folder": "cards/guess/20261218-legend.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261218-legend.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #41. 61 points in one game. Here's every shot. Who did it?\n\nLast time's answer: Kelly Oubre Jr. (IND), 33 pts vs his usual 14.1. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-12-18T20:00:00-06:00",
-      "title": "Guess the player #41",
-      "queued_at": "2026-12-18T08:41:10+00:00",
-      "subject": "lebron-61",
-      "n": 41,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261218-legend.mp4"
-      ]
-    },
-    {
       "key": "guess:20261218",
       "kind": "guess",
       "test": false,
