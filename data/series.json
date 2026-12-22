@@ -1,5 +1,5 @@
 {
- "n": 44,
+ "n": 45,
  "days": {
   "20261107": {
    "n": 1,
@@ -291,6 +291,12 @@
    "slug": "arenas-2007",
    "key": "legend:20261221",
    "answer": "Gilbert Arenas, 2006-07 season"
+  },
+  "20261222": {
+   "n": 45,
+   "kind": "current",
+   "key": "guess:20261221",
+   "answer": "LaMelo Ball (MIN), 39 pts vs his usual 20.1"
   }
  },
  "used": [

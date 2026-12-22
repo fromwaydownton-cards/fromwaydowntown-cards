@@ -1,0 +1,352 @@
+{
+ "pick": {
+  "id": "4432816",
+  "name": "LaMelo Ball",
+  "team": "MIN",
+  "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png",
+  "pts": 39,
+  "reb": 4,
+  "ast": 7,
+  "stl": 1,
+  "blk": 1,
+  "tov": 1,
+  "fgm": 16,
+  "fga": 29,
+  "tpm": 6,
+  "tpa": 10,
+  "pm": -5,
+  "ftm": 1,
+  "fta": 2,
+  "pf": 5,
+  "min": 35,
+  "oreb": 1,
+  "dreb": 3,
+  "game": "401910164",
+  "normal": 20.1,
+  "normal_src": "last season",
+  "jump": 18.9
+ },
+ "shots": {
+  "player": {
+   "id": "4432816",
+   "name": "LaMelo Ball",
+   "team": "MIN",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png",
+   "pts": 39,
+   "reb": 4,
+   "ast": 7,
+   "stl": 1,
+   "blk": 1,
+   "tov": 1,
+   "fgm": 16,
+   "fga": 29,
+   "tpm": 6,
+   "tpa": 10,
+   "pm": -5,
+   "ftm": 1,
+   "fta": 2,
+   "pf": 5,
+   "min": 35,
+   "oreb": 1,
+   "dreb": 3,
+   "game": "401910164",
+   "normal": 20.1,
+   "normal_src": "last season",
+   "jump": 18.9
+  },
+  "shots": [
+   {
+    "x": 24,
+    "y": 1,
+    "made": false,
+    "value": 0,
+    "type": "Running Finger Roll Layup",
+    "text": "Miles Bridges blocks LaMelo Ball 's 1-foot two point shot",
+    "period": 1,
+    "clock": "10:09"
+   },
+   {
+    "x": 8,
+    "y": 25,
+    "made": false,
+    "value": 0,
+    "type": "Step Back Jump Shot",
+    "text": "LaMelo Ball misses 30-foot three point step back jumpshot",
+    "period": 1,
+    "clock": "9:40"
+   },
+   {
+    "x": 26,
+    "y": 33,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "LaMelo Ball misses 32-foot three point pullup jump shot",
+    "period": 1,
+    "clock": "8:40"
+   },
+   {
+    "x": 26,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Layup Shot",
+    "text": "LaMelo Ball makes 1-foot layup (Rudy Gobert assists)",
+    "period": 1,
+    "clock": "8:35"
+   },
+   {
+    "x": 35,
+    "y": 2,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Jump Shot",
+    "text": "LaMelo Ball misses driving floating jump shot",
+    "period": 1,
+    "clock": "8:06"
+   },
+   {
+    "x": 2,
+    "y": 8,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "LaMelo Ball misses 24-foot three point jumper",
+    "period": 1,
+    "clock": "7:41"
+   },
+   {
+    "x": 26,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Layup Running Reverse",
+    "text": "LaMelo Ball makes two point shot (Jonathan Kuminga assists)",
+    "period": 1,
+    "clock": "6:29"
+   },
+   {
+    "x": 19,
+    "y": 10,
+    "made": true,
+    "value": 2,
+    "type": "Step Back Jump Shot",
+    "text": "LaMelo Ball makes 11-foot step back jumpshot",
+    "period": 1,
+    "clock": "5:45"
+   },
+   {
+    "x": 23,
+    "y": 28,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "LaMelo Ball makes 27-foot three point jumper (Rudy Gobert assists)",
+    "period": 2,
+    "clock": "9:41"
+   },
+   {
+    "x": 25,
+    "y": 3,
+    "made": false,
+    "value": 0,
+    "type": "Driving Layup Shot",
+    "text": "LaMelo Ball misses driving layup",
+    "period": 2,
+    "clock": "9:01"
+   },
+   {
+    "x": 23,
+    "y": 26,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "LaMelo Ball misses 26-foot three point jumper",
+    "period": 2,
+    "clock": "8:10"
+   },
+   {
+    "x": 25,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Dunk Shot",
+    "text": "LaMelo Ball makes 1-foot dunk (Rudy Gobert assists)",
+    "period": 2,
+    "clock": "6:04"
+   },
+   {
+    "x": 24,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Layup Shot",
+    "text": "LaMelo Ball makes 1-foot layup (Jonathan Kuminga assists)",
+    "period": 2,
+    "clock": "5:32"
+   },
+   {
+    "x": 24,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Layup Shot",
+    "text": "LaMelo Ball makes layup",
+    "period": 2,
+    "clock": "5:02"
+   },
+   {
+    "x": 23,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "LaMelo Ball makes driving layup",
+    "period": 2,
+    "clock": "4:35"
+   },
+   {
+    "x": 31,
+    "y": 3,
+    "made": true,
+    "value": 2,
+    "type": "Driving Floating Bank Jump Shot",
+    "text": "LaMelo Ball makes 6-foot two point shot",
+    "period": 3,
+    "clock": "10:50"
+   },
+   {
+    "x": 27,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "LaMelo Ball makes driving layup (Rudy Gobert assists)",
+    "period": 3,
+    "clock": "10:22"
+   },
+   {
+    "x": 8,
+    "y": 22,
+    "made": true,
+    "value": 3,
+    "type": "Step Back Jump Shot",
+    "text": "LaMelo Ball makes 27-foot three point step back jumpshot",
+    "period": 3,
+    "clock": "8:32"
+   },
+   {
+    "x": 12,
+    "y": 24,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "LaMelo Ball makes 27-foot three pointer",
+    "period": 3,
+    "clock": "6:56"
+   },
+   {
+    "x": 22,
+    "y": 13,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Jump Shot",
+    "text": "LaMelo Ball misses driving floating jump shot",
+    "period": 3,
+    "clock": "6:16"
+   },
+   {
+    "x": 27,
+    "y": 1,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Bank Jump Shot",
+    "text": "LaMelo Ball misses two point shot",
+    "period": 4,
+    "clock": "11:47"
+   },
+   {
+    "x": 24,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Driving Finger Roll Layup",
+    "text": "LaMelo Ball makes 1-foot two point shot",
+    "period": 4,
+    "clock": "9:35"
+   },
+   {
+    "x": 2,
+    "y": 16,
+    "made": true,
+    "value": 3,
+    "type": "Step Back Jump Shot",
+    "text": "LaMelo Ball makes 27-foot three point step back jumpshot (Zyon Pullin assists)",
+    "period": 4,
+    "clock": "9:02"
+   },
+   {
+    "x": 16,
+    "y": 25,
+    "made": true,
+    "value": 3,
+    "type": "Step Back Jump Shot",
+    "text": "LaMelo Ball makes 26-foot three point step back jumpshot",
+    "period": 4,
+    "clock": "7:01"
+   },
+   {
+    "x": 19,
+    "y": 9,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Jump Shot",
+    "text": "LaMelo Ball misses driving floating jump shot",
+    "period": 4,
+    "clock": "6:31"
+   },
+   {
+    "x": 23,
+    "y": 27,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "LaMelo Ball makes 26-foot three pointer",
+    "period": 4,
+    "clock": "4:30"
+   },
+   {
+    "x": 15,
+    "y": 5,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Bank Jump Shot",
+    "text": "LaMelo Ball misses two point shot",
+    "period": 4,
+    "clock": "1:18"
+   },
+   {
+    "x": 28,
+    "y": 10,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Jump Shot",
+    "text": "LaMelo Ball misses driving floating jump shot",
+    "period": 4,
+    "clock": "15.1"
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "made": false,
+    "value": 0,
+    "type": "Tip Shot",
+    "text": "LaMelo Ball misses tip shot",
+    "period": 4,
+    "clock": "11.0"
+   }
+  ],
+  "ft_made": 1,
+  "ft_att": 2
+ }
+}

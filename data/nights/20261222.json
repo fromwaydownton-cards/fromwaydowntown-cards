@@ -1,0 +1,37 @@
+{
+ "date": "20261222",
+ "games": [
+  {
+   "id": "401910169",
+   "start": "2026-12-23T00:00Z",
+   "final": false,
+   "status": "12/22 - 7:00 PM EST",
+   "home": "WAS",
+   "away": "TOR",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910170",
+   "start": "2026-12-23T01:00Z",
+   "final": false,
+   "status": "12/22 - 8:00 PM EST",
+   "home": "OKC",
+   "away": "DET",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910171",
+   "start": "2026-12-23T03:30Z",
+   "final": false,
+   "status": "12/22 - 10:30 PM EST",
+   "home": "GSW",
+   "away": "DAL",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}
