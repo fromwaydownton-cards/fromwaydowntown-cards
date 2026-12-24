@@ -1,5 +1,5 @@
 {
- "n": 46,
+ "n": 47,
  "days": {
   "20261107": {
    "n": 1,
@@ -304,6 +304,12 @@
    "slug": "webber-2001",
    "key": "legend:20261223",
    "answer": "Chris Webber, 2000-01 season"
+  },
+  "20261224": {
+   "n": 47,
+   "kind": "current",
+   "key": "guess:20261223",
+   "answer": "Caleb Martin (DAL), 26 pts vs his usual 3.9"
   }
  },
  "used": [
