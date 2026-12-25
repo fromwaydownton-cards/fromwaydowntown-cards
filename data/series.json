@@ -1,5 +1,5 @@
 {
- "n": 47,
+ "n": 48,
  "days": {
   "20261107": {
    "n": 1,
@@ -310,6 +310,13 @@
    "kind": "current",
    "key": "guess:20261223",
    "answer": "Caleb Martin (DAL), 26 pts vs his usual 3.9"
+  },
+  "20261225": {
+   "n": 48,
+   "kind": "legend",
+   "slug": "korver-2015",
+   "key": "legend:20261225",
+   "answer": "Kyle Korver, 2014-15 season"
   }
  },
  "used": [
@@ -340,6 +347,7 @@
   "lebron-61",
   "deandre-2015",
   "arenas-2007",
-  "webber-2001"
+  "webber-2001",
+  "korver-2015"
  ]
 }

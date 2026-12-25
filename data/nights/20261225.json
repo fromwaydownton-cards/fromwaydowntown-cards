@@ -1,0 +1,57 @@
+{
+ "date": "20261225",
+ "games": [
+  {
+   "id": "401909097",
+   "start": "2026-12-25T17:00Z",
+   "final": false,
+   "status": "12/25 - 12:00 PM EST",
+   "home": "NYK",
+   "away": "SAS",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401909098",
+   "start": "2026-12-25T19:30Z",
+   "final": false,
+   "status": "12/25 - 2:30 PM EST",
+   "home": "BOS",
+   "away": "MIA",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401909099",
+   "start": "2026-12-25T22:00Z",
+   "final": false,
+   "status": "12/25 - 5:00 PM EST",
+   "home": "LAL",
+   "away": "PHI",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401909100",
+   "start": "2026-12-26T01:00Z",
+   "final": false,
+   "status": "12/25 - 8:00 PM EST",
+   "home": "MIN",
+   "away": "OKC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401909101",
+   "start": "2026-12-26T03:30Z",
+   "final": false,
+   "status": "12/25 - 10:30 PM EST",
+   "home": "GSW",
+   "away": "DEN",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}
