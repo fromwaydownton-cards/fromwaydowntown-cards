@@ -56,6 +56,25 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261225-legend.mp4"
       ]
+    },
+    {
+      "key": "guess:20261225",
+      "kind": "guess",
+      "test": false,
+      "folder": "cards/guess/20261225-guess.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261225-guess.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #49. 31 points last night from a guy who usually scores 8.3. Who is it?\n\nLast time's answer: Kyle Korver, 2014-15 season. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-26T20:00:00-06:00",
+      "title": "Guess the player #49",
+      "queued_at": "2026-12-26T06:47:43+00:00",
+      "subject": "current",
+      "n": 49,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261225-guess.mp4"
+      ]
     }
   ]
 }

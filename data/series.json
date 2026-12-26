@@ -1,5 +1,5 @@
 {
- "n": 48,
+ "n": 49,
  "days": {
   "20261107": {
    "n": 1,
@@ -317,6 +317,12 @@
    "slug": "korver-2015",
    "key": "legend:20261225",
    "answer": "Kyle Korver, 2014-15 season"
+  },
+  "20261226": {
+   "n": 49,
+   "kind": "current",
+   "key": "guess:20261225",
+   "answer": "Jared McCain (OKC), 31 pts vs his usual 8.3"
   }
  },
  "used": [
