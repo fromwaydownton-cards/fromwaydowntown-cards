@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "legend:20261223",
-      "kind": "legend",
-      "test": false,
-      "folder": "cards/guess/20261223-legend.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261223-legend.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #46. His shot chart from the 2000-01 season: 27.1 points a game. Who is it?\n\nLast time's answer: LaMelo Ball (MIN), 39 pts vs his usual 20.1. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-12-23T20:00:00-06:00",
-      "title": "Guess the player #46",
-      "queued_at": "2026-12-23T10:42:34+00:00",
-      "subject": "webber-2001",
-      "n": 46,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261223-legend.mp4"
-      ]
-    },
-    {
       "key": "guess:20261223",
       "kind": "guess",
       "test": false,
