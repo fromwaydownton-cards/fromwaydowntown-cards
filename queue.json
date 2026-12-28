@@ -1,25 +1,6 @@
 {
   "queue": [
     {
-      "key": "legend:20261225",
-      "kind": "legend",
-      "test": false,
-      "folder": "cards/guess/20261225-legend.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261225-legend.jpg"
-      ],
-      "caption": "GUESS THE PLAYER #48. His shot chart from the 2014-15 season: 12.1 points a game. Who is it?\n\nLast time's answer: Caleb Martin (DAL), 26 pts vs his usual 3.9. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
-      "first_comment": "",
-      "post_at": "2026-12-25T20:00:00-06:00",
-      "title": "Guess the player #48",
-      "queued_at": "2026-12-25T08:05:53+00:00",
-      "subject": "korver-2015",
-      "n": 48,
-      "videos": [
-        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261225-legend.mp4"
-      ]
-    },
-    {
       "key": "guess:20261225",
       "kind": "guess",
       "test": false,
@@ -55,6 +36,76 @@
       "n": 50,
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261227-legend.mp4"
+      ]
+    },
+    {
+      "key": "weekly:20261227",
+      "kind": "weekly",
+      "test": false,
+      "folder": "cards/weekly/20261221-20261227-1.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261221-20261227-1.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261221-20261227-2.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261221-20261227-3.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261221-20261227-4.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261221-20261227-5.jpg",
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/weekly/20261221-20261227-6.jpg"
+      ],
+      "caption": "Cooper Flagg led the league with 36.3 points a game this week. Who had the best week?\n\nNBA weekly leaders, Dec 21-27 (per game, min 2 games).\n\nPoints: Cooper Flagg (DAL) 36.3 PPG\nRebounds: Rudy Gobert (MIN) 14.8 RPG\nAssists: Keyonte George (UTA) 13.0 APG\nSteals: Kris Dunn (DEN) 4.0 SPG\nBlocks: Walker Kessler (LAL) 3.2 BPG\nThrees Made: Lauri Markkanen (UTA) 5.3 3PM\n\nDrop your pick in the comments. Follow for Guess the Player every night.\n\n#NBA #NBAStats #hoops #basketball",
+      "carousel_on": [
+        "facebook",
+        "instagram"
+      ],
+      "first_comment": "Best week? Vote \ud83d\udc47 1) Flagg  2) Gobert  3) George",
+      "post_at": "2026-12-28T12:00:00-06:00",
+      "title": "NBA weekly leaders Dec 21-27",
+      "week": [
+        "20261221",
+        "20261227"
+      ],
+      "queued_at": "2026-12-28T10:27:34+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261227-weekly.mp4"
+      ]
+    },
+    {
+      "key": "mvp:20261227",
+      "kind": "mvp",
+      "test": false,
+      "folder": "cards/mvp/20261221-20261227.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/mvp/20261221-20261227.jpg"
+      ],
+      "caption": "MVP LADDER, week of Dec 21-Dec 27. Is Flagg really No. 1?\n\n1. Cooper Flagg (DAL) 36.3 PPG, on/off +20, team 19-11\n2. Desmond Bane (ORL) 26.5 PPG, on/off +60, team 17-14\n3. Victor Wembanyama (SAS) 33.0 PPG, on/off +19, team 28-6\n4. Luka Doncic (LAL) 31.5 PPG, on/off +37, team 24-8\n5. Jamal Murray (DEN) 29.8 PPG, on/off +22, team 18-12\n\nRanked by Game Score, on/off impact and team record. Who's too high? Who's missing?\n\n#NBA #MVP #NBAStats #hoops #basketball",
+      "first_comment": "Your top 5? Drop it below \ud83d\udc47",
+      "post_at": "2026-12-28T17:00:00-06:00",
+      "week": [
+        "20261221",
+        "20261227"
+      ],
+      "title": "MVP ladder Dec 21-Dec 27",
+      "queued_at": "2026-12-28T10:27:35+00:00",
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261227-mvp.mp4"
+      ]
+    },
+    {
+      "key": "legend:20261228",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261228-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261228-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #51. His shot chart from the 2012-13 season: 26.8 points a game. Who is it?\n\nLast time's answer: Vince Carter, 2000-01 season. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-28T20:00:00-06:00",
+      "title": "Guess the player #51",
+      "queued_at": "2026-12-28T10:29:27+00:00",
+      "subject": "lebron-2013",
+      "n": 51,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261228-legend.mp4"
       ]
     }
   ]

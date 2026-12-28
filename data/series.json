@@ -1,5 +1,5 @@
 {
- "n": 50,
+ "n": 51,
  "days": {
   "20261107": {
    "n": 1,
@@ -330,6 +330,13 @@
    "slug": "vince-2001",
    "key": "legend:20261227",
    "answer": "Vince Carter, 2000-01 season"
+  },
+  "20261228": {
+   "n": 51,
+   "kind": "legend",
+   "slug": "lebron-2013",
+   "key": "legend:20261228",
+   "answer": "LeBron James, 2012-13 season"
   }
  },
  "used": [
@@ -362,6 +369,7 @@
   "arenas-2007",
   "webber-2001",
   "korver-2015",
-  "vince-2001"
+  "vince-2001",
+  "lebron-2013"
  ]
 }
