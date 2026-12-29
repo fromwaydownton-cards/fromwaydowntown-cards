@@ -1,0 +1,97 @@
+{
+ "date": "20261229",
+ "games": [
+  {
+   "id": "401910211",
+   "start": "2026-12-30T00:00Z",
+   "final": false,
+   "status": "12/29 - 7:00 PM EST",
+   "home": "ATL",
+   "away": "CHI",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910212",
+   "start": "2026-12-30T00:00Z",
+   "final": false,
+   "status": "12/29 - 7:00 PM EST",
+   "home": "CHA",
+   "away": "ORL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910213",
+   "start": "2026-12-30T00:00Z",
+   "final": false,
+   "status": "12/29 - 7:00 PM EST",
+   "home": "IND",
+   "away": "LAC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910214",
+   "start": "2026-12-30T01:00Z",
+   "final": false,
+   "status": "12/29 - 8:00 PM EST",
+   "home": "DAL",
+   "away": "MIA",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910215",
+   "start": "2026-12-30T01:00Z",
+   "final": false,
+   "status": "12/29 - 8:00 PM EST",
+   "home": "MEM",
+   "away": "SAS",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910216",
+   "start": "2026-12-30T01:00Z",
+   "final": false,
+   "status": "12/29 - 8:00 PM EST",
+   "home": "OKC",
+   "away": "MIL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910217",
+   "start": "2026-12-30T03:00Z",
+   "final": false,
+   "status": "12/29 - 10:00 PM EST",
+   "home": "POR",
+   "away": "BKN",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910218",
+   "start": "2026-12-30T03:00Z",
+   "final": false,
+   "status": "12/29 - 10:00 PM EST",
+   "home": "SAC",
+   "away": "PHI",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910219",
+   "start": "2026-12-30T03:30Z",
+   "final": false,
+   "status": "12/29 - 10:30 PM EST",
+   "home": "LAL",
+   "away": "HOU",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}

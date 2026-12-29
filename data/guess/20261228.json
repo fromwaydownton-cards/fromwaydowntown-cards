@@ -1,0 +1,212 @@
+{
+ "pick": {
+  "id": "4397040",
+  "name": "Brandon Williams",
+  "team": "GSW",
+  "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png",
+  "pts": 34,
+  "reb": 5,
+  "ast": 5,
+  "stl": 0,
+  "blk": 0,
+  "tov": 2,
+  "fgm": 9,
+  "fga": 15,
+  "tpm": 3,
+  "tpa": 5,
+  "pm": 24,
+  "ftm": 13,
+  "fta": 15,
+  "pf": 3,
+  "min": 22,
+  "oreb": 1,
+  "dreb": 4,
+  "game": "401910209",
+  "normal": 13.0,
+  "normal_src": "last season",
+  "jump": 21.0
+ },
+ "shots": {
+  "player": {
+   "id": "4397040",
+   "name": "Brandon Williams",
+   "team": "GSW",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png",
+   "pts": 34,
+   "reb": 5,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "tov": 2,
+   "fgm": 9,
+   "fga": 15,
+   "tpm": 3,
+   "tpa": 5,
+   "pm": 24,
+   "ftm": 13,
+   "fta": 15,
+   "pf": 3,
+   "min": 22,
+   "oreb": 1,
+   "dreb": 4,
+   "game": "401910209",
+   "normal": 13.0,
+   "normal_src": "last season",
+   "jump": 21.0
+  },
+  "shots": [
+   {
+    "x": 35,
+    "y": 13,
+    "made": false,
+    "value": 0,
+    "type": "Step Back Jump Shot",
+    "text": "Brandon Williams misses 16-foot step back jumpshot",
+    "period": 1,
+    "clock": "4:15"
+   },
+   {
+    "x": 38,
+    "y": 22,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Brandon Williams makes 25-foot three point jumper (Gui Santos assists)",
+    "period": 1,
+    "clock": "2:17"
+   },
+   {
+    "x": 26,
+    "y": 2,
+    "made": true,
+    "value": 2,
+    "type": "Driving Layup Shot",
+    "text": "Brandon Williams makes driving layup",
+    "period": 1,
+    "clock": "0.5"
+   },
+   {
+    "x": 20,
+    "y": 25,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Brandon Williams misses 25-foot three point pullup jump shot",
+    "period": 2,
+    "clock": "6:55"
+   },
+   {
+    "x": 30,
+    "y": 25,
+    "made": false,
+    "value": 0,
+    "type": "Jump Shot",
+    "text": "Brandon Williams misses 25-foot three point jumper",
+    "period": 2,
+    "clock": "6:43"
+   },
+   {
+    "x": 21,
+    "y": 13,
+    "made": true,
+    "value": 2,
+    "type": "Pullup Jump Shot",
+    "text": "Brandon Williams makes 13-foot pullup jump shot",
+    "period": 2,
+    "clock": "6:31"
+   },
+   {
+    "x": 20,
+    "y": 13,
+    "made": true,
+    "value": 2,
+    "type": "Pullup Jump Shot",
+    "text": "Brandon Williams makes 13-foot pullup jump shot",
+    "period": 3,
+    "clock": "6:05"
+   },
+   {
+    "x": 24,
+    "y": 7,
+    "made": false,
+    "value": 0,
+    "type": "Driving Floating Bank Jump Shot",
+    "text": "Brandon Williams misses two point shot",
+    "period": 3,
+    "clock": "4:32"
+   },
+   {
+    "x": 26,
+    "y": 12,
+    "made": true,
+    "value": 2,
+    "type": "Turnaround Fade Away Jump Shot",
+    "text": "Brandon Williams makes 11-foot two point shot",
+    "period": 3,
+    "clock": "2:06"
+   },
+   {
+    "x": 22,
+    "y": 3,
+    "made": true,
+    "value": 2,
+    "type": "Running Finger Roll Layup",
+    "text": "Brandon Williams makes two point shot (Gui Santos assists)",
+    "period": 3,
+    "clock": "6.6"
+   },
+   {
+    "x": 12,
+    "y": 6,
+    "made": false,
+    "value": 0,
+    "type": "Pullup Jump Shot",
+    "text": "Brandon Williams misses 14-foot pullup jump shot",
+    "period": 4,
+    "clock": "7:03"
+   },
+   {
+    "x": 29,
+    "y": 3,
+    "made": false,
+    "value": 0,
+    "type": "Running Finger Roll Layup",
+    "text": "Brandon Williams misses two point shot",
+    "period": 4,
+    "clock": "6:14"
+   },
+   {
+    "x": 13,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Pullup Jump Shot",
+    "text": "Brandon Williams makes 12-foot pullup jump shot",
+    "period": 4,
+    "clock": "3:55"
+   },
+   {
+    "x": 44,
+    "y": 20,
+    "made": true,
+    "value": 3,
+    "type": "Pullup Jump Shot",
+    "text": "Brandon Williams makes 26-foot three pointer (Yaxel Lendeborg assists)",
+    "period": 4,
+    "clock": "1:41"
+   },
+   {
+    "x": 8,
+    "y": 19,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Brandon Williams makes 25-foot three point jumper (Gui Santos assists)",
+    "period": 4,
+    "clock": "1:34"
+   }
+  ],
+  "ft_made": 13,
+  "ft_att": 15
+ }
+}

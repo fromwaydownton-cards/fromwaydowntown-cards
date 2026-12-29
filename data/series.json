@@ -1,5 +1,5 @@
 {
- "n": 51,
+ "n": 52,
  "days": {
   "20261107": {
    "n": 1,
@@ -337,6 +337,12 @@
    "slug": "lebron-2013",
    "key": "legend:20261228",
    "answer": "LeBron James, 2012-13 season"
+  },
+  "20261229": {
+   "n": 52,
+   "kind": "current",
+   "key": "guess:20261228",
+   "answer": "Brandon Williams (GSW), 34 pts vs his usual 13"
   }
  },
  "used": [
