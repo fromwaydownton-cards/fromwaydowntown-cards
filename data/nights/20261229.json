@@ -5,31 +5,31 @@
    "id": "401910211",
    "start": "2026-12-30T00:00Z",
    "final": false,
-   "status": "12/29 - 7:00 PM EST",
+   "status": "5:01 - 1st",
    "home": "ATL",
    "away": "CHI",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 15,
+   "away_score": 17
   },
   {
    "id": "401910212",
    "start": "2026-12-30T00:00Z",
    "final": false,
-   "status": "12/29 - 7:00 PM EST",
+   "status": "2:56 - 1st",
    "home": "CHA",
    "away": "ORL",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 25,
+   "away_score": 16
   },
   {
    "id": "401910213",
    "start": "2026-12-30T00:00Z",
    "final": false,
-   "status": "12/29 - 7:00 PM EST",
+   "status": "4:23 - 1st",
    "home": "IND",
    "away": "LAC",
-   "home_score": 0,
-   "away_score": 0
+   "home_score": 21,
+   "away_score": 14
   },
   {
    "id": "401910214",
