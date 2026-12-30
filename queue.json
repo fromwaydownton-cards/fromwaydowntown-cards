@@ -107,6 +107,25 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261228-guess.mp4"
       ]
+    },
+    {
+      "key": "legend:20261230",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20261230-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20261230-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #53. His shot chart from the 2006-07 season: 24.6 points a game. Who is it?\n\nLast time's answer: Brandon Williams (GSW), 34 pts vs his usual 13. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2026-12-30T20:00:00-06:00",
+      "title": "Guess the player #53",
+      "queued_at": "2026-12-30T06:59:52+00:00",
+      "subject": "dirk-2007",
+      "n": 53,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261230-legend.mp4"
+      ]
     }
   ]
 }

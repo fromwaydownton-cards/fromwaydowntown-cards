@@ -1,5 +1,5 @@
 {
- "n": 52,
+ "n": 53,
  "days": {
   "20261107": {
    "n": 1,
@@ -343,6 +343,13 @@
    "kind": "current",
    "key": "guess:20261228",
    "answer": "Brandon Williams (GSW), 34 pts vs his usual 13"
+  },
+  "20261230": {
+   "n": 53,
+   "kind": "legend",
+   "slug": "dirk-2007",
+   "key": "legend:20261230",
+   "answer": "Dirk Nowitzki, 2006-07 season"
   }
  },
  "used": [
@@ -376,6 +383,7 @@
   "webber-2001",
   "korver-2015",
   "vince-2001",
-  "lebron-2013"
+  "lebron-2013",
+  "dirk-2007"
  ]
 }
