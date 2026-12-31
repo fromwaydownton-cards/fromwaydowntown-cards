@@ -1,5 +1,5 @@
 {
- "n": 53,
+ "n": 54,
  "days": {
   "20261107": {
    "n": 1,
@@ -350,6 +350,12 @@
    "slug": "dirk-2007",
    "key": "legend:20261230",
    "answer": "Dirk Nowitzki, 2006-07 season"
+  },
+  "20261231": {
+   "n": 54,
+   "kind": "current",
+   "key": "guess:20261230",
+   "answer": "Miles Bridges (PHX), 33 pts vs his usual 17.1"
   }
  },
  "used": [
