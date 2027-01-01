@@ -1,0 +1,67 @@
+{
+ "date": "20270101",
+ "games": [
+  {
+   "id": "401910235",
+   "start": "2027-01-01T22:00Z",
+   "final": false,
+   "status": "1/1 - 5:00 PM EST",
+   "home": "WAS",
+   "away": "SAS",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910236",
+   "start": "2027-01-02T00:30Z",
+   "final": false,
+   "status": "1/1 - 7:30 PM EST",
+   "home": "DET",
+   "away": "ORL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910237",
+   "start": "2027-01-02T00:30Z",
+   "final": false,
+   "status": "1/1 - 7:30 PM EST",
+   "home": "TOR",
+   "away": "LAC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910238",
+   "start": "2027-01-02T01:00Z",
+   "final": false,
+   "status": "1/1 - 8:00 PM EST",
+   "home": "MIL",
+   "away": "PHI",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910239",
+   "start": "2027-01-02T01:30Z",
+   "final": false,
+   "status": "1/1 - 8:30 PM EST",
+   "home": "HOU",
+   "away": "DAL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910240",
+   "start": "2027-01-02T02:30Z",
+   "final": false,
+   "status": "1/1 - 9:30 PM EST",
+   "home": "UTA",
+   "away": "BOS",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}

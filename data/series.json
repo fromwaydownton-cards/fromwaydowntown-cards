@@ -1,5 +1,5 @@
 {
- "n": 54,
+ "n": 55,
  "days": {
   "20261107": {
    "n": 1,
@@ -356,6 +356,13 @@
    "kind": "current",
    "key": "guess:20261230",
    "answer": "Miles Bridges (PHX), 33 pts vs his usual 17.1"
+  },
+  "20270101": {
+   "n": 55,
+   "kind": "legend",
+   "slug": "kidd-2002",
+   "key": "legend:20270101",
+   "answer": "Jason Kidd, 2001-02 season"
   }
  },
  "used": [
@@ -390,6 +397,7 @@
   "korver-2015",
   "vince-2001",
   "lebron-2013",
-  "dirk-2007"
+  "dirk-2007",
+  "kidd-2002"
  ]
 }

@@ -56,6 +56,25 @@
       "videos": [
         "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20261230-guess.mp4"
       ]
+    },
+    {
+      "key": "legend:20270101",
+      "kind": "legend",
+      "test": false,
+      "folder": "cards/guess/20270101-legend.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/main/cards/guess/20270101-legend.jpg"
+      ],
+      "caption": "GUESS THE PLAYER #55. His shot chart from the 2001-02 season: 14.7 points a game. Who is it?\n\nLast time's answer: Miles Bridges (PHX), 33 pts vs his usual 17.1. Did you get it?\n\nDrop your guess in the comments. Answer in tomorrow's post. Follow so you don't miss one.\n\n#NBA #GuessThePlayer #NBAStats #hoops #basketball",
+      "first_comment": "",
+      "post_at": "2027-01-01T20:00:00-06:00",
+      "title": "Guess the player #55",
+      "queued_at": "2027-01-01T10:35:55+00:00",
+      "subject": "kidd-2002",
+      "n": 55,
+      "videos": [
+        "https://raw.githubusercontent.com/fromwaydownton-cards/fromwaydowntown-cards/media/20270101-legend.mp4"
+      ]
     }
   ]
 }
