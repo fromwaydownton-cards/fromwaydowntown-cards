@@ -1,0 +1,107 @@
+{
+ "date": "20270102",
+ "games": [
+  {
+   "id": "401910241",
+   "start": "2027-01-02T18:00Z",
+   "final": false,
+   "status": "1/2 - 1:00 PM EST",
+   "home": "CHA",
+   "away": "CLE",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910242",
+   "start": "2027-01-02T22:00Z",
+   "final": false,
+   "status": "1/2 - 5:00 PM EST",
+   "home": "DEN",
+   "away": "NYK",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910243",
+   "start": "2027-01-03T00:00Z",
+   "final": false,
+   "status": "1/2 - 7:00 PM EST",
+   "home": "IND",
+   "away": "MIN",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910244",
+   "start": "2027-01-03T00:00Z",
+   "final": false,
+   "status": "1/2 - 7:00 PM EST",
+   "home": "NOP",
+   "away": "MIA",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910245",
+   "start": "2027-01-03T00:30Z",
+   "final": false,
+   "status": "1/2 - 7:30 PM EST",
+   "home": "ATL",
+   "away": "DAL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910246",
+   "start": "2027-01-03T01:00Z",
+   "final": false,
+   "status": "1/2 - 8:00 PM EST",
+   "home": "CHI",
+   "away": "LAL",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910247",
+   "start": "2027-01-03T01:00Z",
+   "final": false,
+   "status": "1/2 - 8:00 PM EST",
+   "home": "OKC",
+   "away": "UTA",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910248",
+   "start": "2027-01-03T01:30Z",
+   "final": false,
+   "status": "1/2 - 8:30 PM EST",
+   "home": "GSW",
+   "away": "BKN",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910249",
+   "start": "2027-01-03T02:00Z",
+   "final": false,
+   "status": "1/2 - 9:00 PM EST",
+   "home": "PHX",
+   "away": "SAC",
+   "home_score": 0,
+   "away_score": 0
+  },
+  {
+   "id": "401910250",
+   "start": "2027-01-03T03:00Z",
+   "final": false,
+   "status": "1/2 - 10:00 PM EST",
+   "home": "POR",
+   "away": "BOS",
+   "home_score": 0,
+   "away_score": 0
+  }
+ ],
+ "players": [],
+ "all_final": false
+}

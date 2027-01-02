@@ -1,5 +1,5 @@
 {
- "n": 55,
+ "n": 56,
  "days": {
   "20261107": {
    "n": 1,
@@ -363,6 +363,12 @@
    "slug": "kidd-2002",
    "key": "legend:20270101",
    "answer": "Jason Kidd, 2001-02 season"
+  },
+  "20270102": {
+   "n": 56,
+   "kind": "current",
+   "key": "guess:20270101",
+   "answer": "Collin Murray-Boyles (TOR), 28 pts vs his usual 8.5"
   }
  },
  "used": [

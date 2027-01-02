@@ -1,0 +1,212 @@
+{
+ "pick": {
+  "id": "5093267",
+  "name": "Collin Murray-Boyles",
+  "team": "TOR",
+  "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+  "pts": 28,
+  "reb": 5,
+  "ast": 2,
+  "stl": 9,
+  "blk": 0,
+  "tov": 0,
+  "fgm": 11,
+  "fga": 15,
+  "tpm": 2,
+  "tpa": 2,
+  "pm": 30,
+  "ftm": 4,
+  "fta": 4,
+  "pf": 3,
+  "min": 29,
+  "oreb": 1,
+  "dreb": 4,
+  "game": "401910237",
+  "normal": 8.5,
+  "normal_src": "last season",
+  "jump": 19.5
+ },
+ "shots": {
+  "player": {
+   "id": "5093267",
+   "name": "Collin Murray-Boyles",
+   "team": "TOR",
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+   "pts": 28,
+   "reb": 5,
+   "ast": 2,
+   "stl": 9,
+   "blk": 0,
+   "tov": 0,
+   "fgm": 11,
+   "fga": 15,
+   "tpm": 2,
+   "tpa": 2,
+   "pm": 30,
+   "ftm": 4,
+   "fta": 4,
+   "pf": 3,
+   "min": 29,
+   "oreb": 1,
+   "dreb": 4,
+   "game": "401910237",
+   "normal": 8.5,
+   "normal_src": "last season",
+   "jump": 19.5
+  },
+  "shots": [
+   {
+    "x": 23,
+    "y": 0,
+    "made": false,
+    "value": 0,
+    "type": "Running Finger Roll Layup",
+    "text": "Isaiah Jackson blocks Collin Murray-Boyles 's 1-foot two point shot",
+    "period": 1,
+    "clock": "11:33"
+   },
+   {
+    "x": 48,
+    "y": -1,
+    "made": true,
+    "value": 3,
+    "type": "Running Jump Shot",
+    "text": "Collin Murray-Boyles makes 22-foot running jump shot (Allen Graves assists)",
+    "period": 1,
+    "clock": "10:06"
+   },
+   {
+    "x": 24,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Dunk Shot",
+    "text": "Collin Murray-Boyles makes dunk (RJ Barrett assists)",
+    "period": 1,
+    "clock": "9:43"
+   },
+   {
+    "x": 25,
+    "y": -1,
+    "made": false,
+    "value": 0,
+    "type": "Driving Layup Shot",
+    "text": "Collin Murray-Boyles misses driving layup",
+    "period": 1,
+    "clock": "8:02"
+   },
+   {
+    "x": 26,
+    "y": 6,
+    "made": false,
+    "value": 0,
+    "type": "Fade Away Jump Shot",
+    "text": "Collin Murray-Boyles misses 5-foot fade away jump shot",
+    "period": 1,
+    "clock": "5:46"
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "made": false,
+    "value": 0,
+    "type": "Layup Shot Putback",
+    "text": "Collin Murray-Boyles misses two point shot",
+    "period": 1,
+    "clock": "5:24"
+   },
+   {
+    "x": 26,
+    "y": -2,
+    "made": true,
+    "value": 2,
+    "type": "Running Finger Roll Layup",
+    "text": "Collin Murray-Boyles makes two point shot (Allen Graves assists)",
+    "period": 1,
+    "clock": "3:46"
+   },
+   {
+    "x": 23,
+    "y": 7,
+    "made": true,
+    "value": 2,
+    "type": "Floating Jump Shot",
+    "text": "Collin Murray-Boyles makes 7-foot floating jump shot (Immanuel Quickley assists)",
+    "period": 2,
+    "clock": "11:18"
+   },
+   {
+    "x": 23,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Finger Roll Layup Shot",
+    "text": "Collin Murray-Boyles makes layup (Alijah Martin assists)",
+    "period": 2,
+    "clock": "10:38"
+   },
+   {
+    "x": 25,
+    "y": -2,
+    "made": true,
+    "value": 2,
+    "type": "Alley Oop Dunk Shot",
+    "text": "Collin Murray-Boyles makes 1-foot alley oop dunk (Immanuel Quickley assists)",
+    "period": 2,
+    "clock": "9:00"
+   },
+   {
+    "x": 25,
+    "y": 0,
+    "made": true,
+    "value": 2,
+    "type": "Driving Dunk Shot",
+    "text": "Collin Murray-Boyles makes driving dunk (Allen Graves assists)",
+    "period": 2,
+    "clock": "1:51"
+   },
+   {
+    "x": 24,
+    "y": -2,
+    "made": true,
+    "value": 2,
+    "type": "Cutting Layup Shot",
+    "text": "Collin Murray-Boyles makes 2-foot layup (Immanuel Quickley assists)",
+    "period": 2,
+    "clock": "41.1"
+   },
+   {
+    "x": 1,
+    "y": 0,
+    "made": true,
+    "value": 3,
+    "type": "Jump Shot",
+    "text": "Collin Murray-Boyles makes 23-foot three point jumper (RJ Barrett assists)",
+    "period": 3,
+    "clock": "11:44"
+   },
+   {
+    "x": 25,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Running Dunk Shot",
+    "text": "Collin Murray-Boyles makes running dunk",
+    "period": 3,
+    "clock": "8:44"
+   },
+   {
+    "x": 25,
+    "y": 1,
+    "made": true,
+    "value": 2,
+    "type": "Driving Finger Roll Layup",
+    "text": "Collin Murray-Boyles makes two point shot (Immanuel Quickley assists)",
+    "period": 3,
+    "clock": "6:37"
+   }
+  ],
+  "ft_made": 4,
+  "ft_att": 4
+ }
+}
